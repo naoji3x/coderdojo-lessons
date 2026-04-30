@@ -1,102 +1,5 @@
 {
-  "cSpell.words": [
-    "analyzability",
-    "asis",
-    "asyncapi",
-    "Backorder",
-    "bcmd",
-    "bierner",
-    "cdfd",
-    "cdsd",
-    "cdsl",
-    "corschenzi",
-    "CSTD",
-    "CTLCRQ",
-    "CTLDEC",
-    "CTLIND",
-    "CTLISS",
-    "CTLITM",
-    "CTLOB",
-    "CTLOI",
-    "CTLPR",
-    "CTLRSK",
-    "CTLST",
-    "cutover",
-    "datacontenttype",
-    "davidanson",
-    "eapis",
-    "efes",
-    "esbenp",
-    "esil",
-    "EXECGEN",
-    "fdfind",
-    "FSCH",
-    "fullpath",
-    "FWBS",
-    "Gantt",
-    "HIPO",
-    "HMAC",
-    "hypercare",
-    "indeg",
-    "INTEG",
-    "lefthook",
-    "lightbox",
-    "MAINT",
-    "mhutchie",
-    "mmdc",
-    "MTBF",
-    "MTTD",
-    "MTTR",
-    "nexts",
-    "openspec",
-    "pipefail",
-    "PMBOK",
-    "QLTY",
-    "QMPLAN",
-    "RACI",
-    "rcmd",
-    "Redmine",
-    "REFDATA",
-    "Resellable",
-    "rgba",
-    "Rulebook",
-    "rulebooks",
-    "SCHMS",
-    "SCHPD",
-    "SCHPM",
-    "SCHSTR",
-    "scmd",
-    "shellcheck",
-    "shfmt",
-    "specdojo",
-    "specversion",
-    "SSOT",
-    "stackable",
-    "Stockout",
-    "Stocktake",
-    "stsd",
-    "succ",
-    "Svgs",
-    "sysd",
-    "systemization",
-    "TAXCLASS",
-    "TESTPLAN",
-    "topo",
-    "trixie",
-    "TSCH",
-    "TWBS",
-    "unifiedjs",
-    "USAB",
-    "vcmd",
-    "vitepress",
-    "VUCA",
-    "WBSDCM",
-    "WBSPJD",
-    "WBSPJM",
-    "WBSSTR",
-    "wcmd",
-    "xychart"
-  ],
+  "cSpell.words": ["davidanson", "esbenp", "unifiedjs"],
 
   // ===== ファイル全体の共通設定 =====
   // 行末の余計な空白を削除
@@ -128,7 +31,6 @@
   },
 
   // ===== Markdown 専用設定 =====
-  "markdown.extension.toc.levels": "2..6",
   "markdown.styles": [".vscode/markdown-preview.css"],
   "[markdown]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
@@ -147,12 +49,7 @@
   "yaml.hover": true,
   "yaml.completion": true,
   "yaml.format.enable": true,
-  "yaml.schemas": {
-    "./docs/shared/schemas/bdd.schema.yaml": ["docs/**/bdd-*.yaml"],
-    "./docs/shared/schemas/esil.schema.yaml": ["docs/**/esil-*.yaml"],
-    "./docs/shared/schemas/sch.schema.yaml": ["docs/**/sch-*.yaml"],
-    "./docs/shared/schemas/wbs.schema.yaml": ["docs/**/wbs-*.yaml"]
-  },
+  "yaml.schemas": {},
 
   "[yaml]": {
     "editor.insertSpaces": true,
@@ -163,15 +60,5 @@
   "files.associations": {
     "*.schema.yaml": "yaml"
   },
-  "json.schemaDownload.enable": false,
-  "chat.tools.terminal.autoApprove": {
-    "/^python - <<'PY'\nfrom pathlib import Path\np = Path\\('/tmp/test-gh-step\\.sh'\\)\np\\.write_text\\('echo \"name=\\$\\(node -p \\\\\\\\\\\\\"require\\(\\\\'\\./tools/specdojo/package\\.json\\\\'\\)\\.name\\\\\\\\\\\\\"\\)\" >> \"\\$GITHUB_OUTPUT\"\\\\n'\\)\nprint\\(p\\.read_text\\(\\)\\)\nPY\nexport GITHUB_OUTPUT=/tmp/ghout && bash -e /tmp/test-gh-step\\.sh$/": {
-      "approve": true,
-      "matchCommandLine": true
-    },
-    "/^set -e\ncd /workspaces/specdojo-handbook\nrg -n --hidden -g '!\\.git' -- 'docs/ja/handbook/rulebooks\\|docs/handbook/rulebooks\\|\\\\\\.\\\\\\./rulebooks/' \\. \\| head -n 120 \\|\\| true$/": {
-      "approve": true,
-      "matchCommandLine": true
-    }
-  }
+  "json.schemaDownload.enable": false
 }
