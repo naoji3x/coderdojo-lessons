@@ -1,0 +1,42 @@
+{
+  "name": "tiny-lessons",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24-trixie",
+
+  "remoteUser": "node",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": false,
+      "upgradePackages": false
+    },
+    "ghcr.io/devcontainers-extra/features/yamllint:2": {},
+    "ghcr.io/devcontainers/features/copilot-cli:1": {},
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/rocker-org/devcontainer-features/apt-packages:1": {
+      "packages": "ripgrep,fd-find,gh,fzf,yq,shellcheck,shfmt",
+      "upgradePackages": false
+    }
+  },
+  "postCreateCommand": "sudo npm install -g @openai/codex && if command -v fdfind >/dev/null 2>&1; then sudo ln -sf $(command -v fdfind) /usr/local/bin/fd; fi",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "davidanson.vscode-markdownlint",
+        "esbenp.prettier-vscode",
+        "redhat.vscode-yaml",
+        "streetsidesoftware.code-spell-checker",
+        "unifiedjs.vscode-remark"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "files.insertFinalNewline": true,
+        "files.trimFinalNewlines": true,
+        "files.trimTrailingWhitespace": true,
+        "terminal.integrated.defaultProfile.linux": "zsh",
+        "terminal.integrated.env.linux": {
+          "PATH": "${workspaceFolder}/node_modules/.bin:${env:PATH}"
+        }
+      }
+    }
+  }
+}
