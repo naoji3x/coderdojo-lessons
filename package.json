@@ -1,0 +1,11 @@
+{
+  "name": "tiny-lessons",
+  "private": true,
+  "scripts": {
+    "vtracer:batch": "tsx scripts/convert_pngs_with_vtracer.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.20.6"
+  }
+}

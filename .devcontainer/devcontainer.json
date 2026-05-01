@@ -8,6 +8,9 @@
       "installZsh": false,
       "upgradePackages": false
     },
+    "ghcr.io/devcontainers/features/rust:1": {
+      "version": "latest"
+    },
     "ghcr.io/devcontainers-extra/features/yamllint:2": {},
     "ghcr.io/devcontainers/features/copilot-cli:1": {},
     "ghcr.io/devcontainers/features/python:1": {},
@@ -17,7 +20,7 @@
       "upgradePackages": false
     }
   },
-  "postCreateCommand": "sudo npm install -g @openai/codex && if command -v fdfind >/dev/null 2>&1; then sudo ln -sf $(command -v fdfind) /usr/local/bin/fd; fi",
+  "postCreateCommand": "sudo npm install -g @openai/codex && cargo install vtracer && if command -v fdfind >/dev/null 2>&1; then sudo ln -sf $(command -v fdfind) /usr/local/bin/fd; fi",
 
   "customizations": {
     "vscode": {
