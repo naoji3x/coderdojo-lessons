@@ -25,6 +25,7 @@
         "github.copilot",
         "github.copilot-chat",
         "openai.chatgpt",
+        "mhutchie.git-graph",
         "davidanson.vscode-markdownlint",
         "esbenp.prettier-vscode",
         "redhat.vscode-yaml",
