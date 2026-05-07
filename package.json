@@ -1,5 +1,5 @@
 {
-  "name": "tiny-lessons",
+  "name": "scratch-lessons",
   "private": true,
   "scripts": {
     "vtracer:batch": "tsx scripts/convert_pngs_with_vtracer.ts"
