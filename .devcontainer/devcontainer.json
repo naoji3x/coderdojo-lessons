@@ -1,8 +1,11 @@
 {
-  "name": "scratch-lessons",
+  "name": "coderdojo-lessons",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:24-trixie",
 
   "remoteUser": "node",
+  "workspaceMount": "source=${localWorkspaceFolder}/..,target=/workspaces/coderdojo-lessons-workspace,type=bind,consistency=cached",
+  "workspaceFolder": "/workspaces/coderdojo-lessons-workspace/coderdojo-lessons",
+  "shutdownAction": "none",
   "features": {
     "ghcr.io/devcontainers/features/common-utils:2": {
       "installZsh": false,
@@ -13,14 +16,27 @@
     },
     "ghcr.io/devcontainers-extra/features/yamllint:2": {},
     "ghcr.io/devcontainers/features/copilot-cli:1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {},
     "ghcr.io/devcontainers/features/python:1": {},
     "ghcr.io/va-h/devcontainers-features/uv:1": {},
     "ghcr.io/rocker-org/devcontainer-features/apt-packages:1": {
-      "packages": "ripgrep,fd-find,gh,fzf,yq,shellcheck,shfmt",
+      "packages": "ripgrep,fd-find,gh,fzf,yq,shellcheck,shfmt,tmux",
       "upgradePackages": false
     }
   },
-  "postCreateCommand": "sudo npm install -g @openai/codex && cargo install vtracer && if command -v fdfind >/dev/null 2>&1; then sudo ln -sf $(command -v fdfind) /usr/local/bin/fd; fi",
+  "postCreateCommand": "bash -lc 'set -euo pipefail; if command -v fdfind >/dev/null 2>&1; then sudo ln -sf \"$(command -v fdfind)\" /usr/local/bin/fd; fi; if ! curl -fsSL https://chatgpt.com/codex/install.sh | CODEX_NON_INTERACTIVE=1 sh; then echo \"Official Codex installer failed. Falling back to npm package.\"; sudo npm install -g @openai/codex@latest; fi; if command -v gh >/dev/null 2>&1; then gh extension install github/gh-copilot --force || true; fi; sudo npm install -g lefthook@latest; cargo install vtracer; if [ -f .devcontainer/tmux.conf ]; then ln -sfn \"$PWD/.devcontainer/tmux.conf\" \"$HOME/.tmux.conf\"; fi'",
+
+  "mounts": [
+    "source=coderdojo-git,target=/home/node/.config/git,type=volume",
+    "source=coderdojo-claude,target=/home/node/.claude,type=volume",
+    "source=coderdojo-codex,target=/home/node/.codex,type=volume",
+    "source=coderdojo-copilot,target=/home/node/.copilot,type=volume",
+    "source=coderdojo-gh,target=/home/node/.config/gh,type=volume"
+  ],
+
+  "containerEnv": {
+    "COPILOT_HOME": "/home/node/.copilot"
+  },
 
   "customizations": {
     "vscode": {
@@ -42,7 +58,7 @@
         "files.trimTrailingWhitespace": true,
         "terminal.integrated.defaultProfile.linux": "zsh",
         "terminal.integrated.env.linux": {
-          "PATH": "${workspaceFolder}/node_modules/.bin:${env:PATH}"
+          "PATH": "${env:HOME}/.local/bin:${workspaceFolder}/node_modules/.bin:${env:PATH}"
         }
       }
     }
