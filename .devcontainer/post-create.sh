@@ -15,6 +15,14 @@ if command -v gh >/dev/null 2>&1; then
   gh extension install github/gh-copilot --force || true
 fi
 
+# Ensure Japanese UTF-8 locale is available for tmux and interactive shells.
+if command -v locale-gen >/dev/null 2>&1; then
+  sudo sed -i 's/^# *\(ja_JP.UTF-8 UTF-8\)/\1/' /etc/locale.gen
+  sudo sed -i 's/^# *\(en_US.UTF-8 UTF-8\)/\1/' /etc/locale.gen
+  sudo locale-gen
+  sudo update-locale LANG=ja_JP.UTF-8 LANGUAGE=ja_JP:ja
+fi
+
 sudo npm install -g lefthook@latest
 cargo install vtracer
 
