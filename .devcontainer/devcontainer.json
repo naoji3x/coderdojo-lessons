@@ -24,7 +24,8 @@
       "upgradePackages": false
     }
   },
-  "postCreateCommand": "bash -lc 'set -euo pipefail; if command -v fdfind >/dev/null 2>&1; then sudo ln -sf \"$(command -v fdfind)\" /usr/local/bin/fd; fi; if ! curl -fsSL https://chatgpt.com/codex/install.sh | CODEX_NON_INTERACTIVE=1 sh; then echo \"Official Codex installer failed. Falling back to npm package.\"; sudo npm install -g @openai/codex@latest; fi; if command -v gh >/dev/null 2>&1; then gh extension install github/gh-copilot --force || true; fi; sudo npm install -g lefthook@latest; cargo install vtracer; if [ -f .devcontainer/tmux.conf ]; then ln -sfn \"$PWD/.devcontainer/tmux.conf\" \"$HOME/.tmux.conf\"; fi'",
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "postStartCommand": "bash .devcontainer/post-start.sh",
 
   "mounts": [
     "source=coderdojo-git,target=/home/node/.config/git,type=volume",
@@ -35,7 +36,8 @@
   ],
 
   "containerEnv": {
-    "COPILOT_HOME": "/home/node/.copilot"
+    "COPILOT_HOME": "/home/node/.copilot",
+    "CLAUDE_CONFIG_DIR": "/home/node/.claude"
   },
 
   "customizations": {
