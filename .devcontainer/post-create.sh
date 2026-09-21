@@ -8,8 +8,22 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # （この後の Codex インストール等で書き込めるように、他の処理より先に実行する）
 bash "${SCRIPT_DIR}/prepare-agent-dirs.sh"
 
+# npm のグローバルインストール先は build 時に root 権限で書き込まれることがある
+# （例: 下記 Codex のフォールバックや lefthook のインストール）。remoteUser（node）が
+# 自己アップデート等でそのファイルを書き換えられず失敗することがあるため、node に所有権を戻す。
+if [ -n "$(npm config get prefix 2>/dev/null)" ]; then
+  sudo chown -R node:node "$(npm config get prefix)"
+fi
+
 if command -v fdfind >/dev/null 2>&1; then
   sudo ln -sf "$(command -v fdfind)" /usr/local/bin/fd
+fi
+
+# Install Claude Code via the official native installer (auto-updates itself under
+# $HOME, unlike the devcontainer feature which installs via a root-owned npm global
+# package and cannot self-update as the node user).
+if ! curl -fsSL https://claude.ai/install.sh | bash; then
+  echo "Warning: Claude Code installer failed. Install it later with: curl -fsSL https://claude.ai/install.sh | bash"
 fi
 
 # Install Codex with remote-control support when possible.
