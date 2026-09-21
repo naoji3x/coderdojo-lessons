@@ -1,19 +1,9 @@
 #!/usr/bin/env bash
+# コンテナ起動のたびに実行されるスクリプト。
+# （devcontainer.json の postStartCommand から呼ばれる）
+# 永続化ボリュームがリセットされた場合に備え、AI CLI 用ディレクトリの権限を毎回整える。
 set -euo pipefail
 
-DIRS=(
-  /home/node/.claude
-  /home/node/.codex
-  /home/node/.copilot
-  /home/node/.config/git
-  /home/node/.config/gh
-)
-
-sudo mkdir -p /home/node/.config
-for d in "${DIRS[@]}"; do
-  sudo mkdir -p "$d"
-  sudo chown -R node:node "$d"
-done
-
-chmod 755 /home/node/.config
-chmod 700 /home/node/.claude /home/node/.codex /home/node/.copilot /home/node/.config/git /home/node/.config/gh || true
+# このスクリプト自身のあるディレクトリ（.devcontainer）
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+bash "${SCRIPT_DIR}/prepare-agent-dirs.sh"
