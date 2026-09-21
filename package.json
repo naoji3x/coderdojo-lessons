@@ -2,10 +2,16 @@
   "name": "scratch-lessons",
   "private": true,
   "scripts": {
-    "vtracer:batch": "tsx scripts/convert_pngs_with_vtracer.ts"
+    "vtracer:batch": "tsx scripts/convert_pngs_with_vtracer.ts",
+    "slides:serve": "marp --theme-set ./themes --server .",
+    "slides:watch": "marp --theme-set ./themes --watch lessons/01-sample/slides.md",
+    "slides:html": "marp --theme-set ./themes lessons/01-sample/slides.md -o dist/01-sample.html",
+    "slides:pdf": "marp --theme-set ./themes lessons/01-sample/slides.md -o dist/01-sample.pdf",
+    "slides:pptx": "marp --theme-set ./themes lessons/01-sample/slides.md -o dist/01-sample.pptx"
   },
   "devDependencies": {
-    "@types/node": "^25.6.0",
-    "tsx": "^4.20.6"
+    "@marp-team/marp-cli": "^4.5.1",
+    "@types/node": "^26.6.2",
+    "tsx": "^4.23.15"
   }
 }

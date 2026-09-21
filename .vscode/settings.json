@@ -1,5 +1,17 @@
 {
-  "cSpell.words": ["davidanson", "esbenp", "mhutchie", "pngs", "unifiedjs", "vtracer"],
+  "cSpell.words": [
+    "anthropics",
+    "davidanson",
+    "esbenp",
+    "marp",
+    "mhutchie",
+    "pngs",
+    "shellcheck",
+    "shfmt",
+    "tini",
+    "unifiedjs",
+    "vtracer"
+  ],
 
   // ===== ファイル全体の共通設定 =====
   // 行末の余計な空白を削除
