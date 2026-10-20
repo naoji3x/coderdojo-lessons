@@ -7,13 +7,17 @@
     "slides:watch": "marp --theme-set ./themes --watch lessons/01-sample/slides.md",
     "slides:html": "marp --theme-set ./themes lessons/01-sample/slides.md -o dist/01-sample.html",
     "slides:pdf": "marp --theme-set ./themes lessons/01-sample/slides.md -o dist/01-sample.pdf",
-    "slides:pptx": "marp --theme-set ./themes lessons/01-sample/slides.md -o dist/01-sample.pptx"
+    "slides:pptx": "marp --theme-set ./themes lessons/01-sample/slides.md -o dist/01-sample.pptx",
+    "prepare": "lefthook install"
   },
   "devDependencies": {
     "@marp-team/marp-cli": "^4.5.1",
     "@slidev/cli": "^53.0.0",
     "@slidev/theme-default": "^0.25.0",
     "@types/node": "^26.6.2",
-    "tsx": "^4.23.15"
+    "lefthook": "^2.2.2",
+    "prettier": "^3.9.10",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
   }
 }
