@@ -11,6 +11,8 @@
   },
   "devDependencies": {
     "@marp-team/marp-cli": "^4.5.1",
+    "@slidev/cli": "^53.0.0",
+    "@slidev/theme-default": "^0.25.0",
     "@types/node": "^26.6.2",
     "tsx": "^4.23.15"
   }
