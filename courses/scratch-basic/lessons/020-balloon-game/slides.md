@@ -18,6 +18,10 @@ info: |
 変数・乱数・クローン・メッセージを組み合わせて、
 自分だけの「遊べる仕組み」を作ろう。
 
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="excited" color="#8d99a6" />
+</div>
+
 :: note ::
 
 小さく作る → 動かす → 直す。プログラマーの考え方で進もう！
@@ -47,6 +51,10 @@ color: white
   <li>10点でクリア画面になる</li>
 </ul>
 
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="excited" color="#8d99a6" />
+</div>
+
 ---
 layout: section
 color: white
@@ -58,6 +66,10 @@ class: section-slide section-observe
 # ゲームのしかけを見つけよう
 
 <div class="text-xl mt-6">「何が変わった？」を言葉にできたら、作るヒントになる。</div>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="happy" color="#8d99a6" />
+</div>
 
 ---
 layout: two-cols-title
@@ -79,6 +91,10 @@ align: l-lt-lt
 どこの数字が変わる？
 
 </StickyNote>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="happy" color="#8d99a6" />
+</div>
 
 :: right ::
 
@@ -102,10 +118,29 @@ color: white
 :: content ::
 
 <div class="idea-grid">
-  <div class="idea-card idea-variable"><h3>1. 変数</h3><p>得点を数える、ゲームの記録係。</p></div>
-  <div class="idea-card idea-random"><h3>2. 乱数</h3><p>風船の場所を毎回変える、びっくり係。</p></div>
-  <div class="idea-card idea-clone"><h3>3. クローン</h3><p>同じ風船を増やす、コピー係。</p></div>
-  <div class="idea-card idea-message"><h3>4. メッセージ</h3><p>クリアを伝える、合図係。</p></div>
+  <div class="idea-card idea-variable">
+    <div class="idea-card-heading"><h3>1. 変数</h3><BackPack :size="58" mood="happy" color="#ff8c1a" /></div>
+    <p>得点を数える、ゲームの記録係。</p>
+  </div>
+  <div class="idea-card idea-random">
+    <div class="idea-card-heading"><h3>2. 乱数</h3><Planet :size="58" mood="excited" color="#43a047" /></div>
+    <p>風船の場所を毎回変える、びっくり係。</p>
+  </div>
+  <div class="idea-card idea-clone">
+    <div class="idea-card-heading">
+      <h3>3. クローン</h3>
+      <span class="clone-characters"><IceCream :size="32" mood="happy" color="#ffb300" /><IceCream :size="32" mood="happy" color="#ffb300" /><IceCream :size="32" mood="happy" color="#ffb300" /></span>
+    </div>
+    <p>同じ風船を増やす、コピー係。</p>
+  </div>
+  <div class="idea-card idea-message">
+    <div class="idea-card-heading"><h3>4. メッセージ</h3><SpeechBubbleGuy :size="58" mood="happy" color="#ffc107" /></div>
+    <p>クリアを伝える、合図係。</p>
+  </div>
+</div>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -114,9 +149,13 @@ color: white
 class: section-slide section-variable
 ---
 
-# 1. 得点を作ろう
+# 1. 得点を作ろう <BackPack :size="62" mood="happy" color="#ff8c1a" />
 
 風船を割った数を、見えるルールにしよう。
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
 
 ---
 layout: two-cols-title
@@ -128,7 +167,7 @@ margin: tight
 
 :: title ::
 
-# 得点は「変数」で数える
+# 得点は「変数」で数える <BackPack :size="52" mood="happy" color="#ff8c1a" />
 
 :: left ::
 
@@ -152,15 +191,23 @@ margin: tight
 
 </ScratchBlocks>
 
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
+
 ---
 layout: section
 color: white
 class: section-slide section-random
 ---
 
-# 2. 風船の出る場所を変えよう
+# 2. 風船の出る場所を変えよう <Planet :size="62" mood="excited" color="#43a047" />
 
 同じ場所ばかりではないから、ゲームがもっと楽しくなる。
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
 
 ---
 layout: two-cols-title
@@ -172,7 +219,7 @@ margin: tight
 
 :: title ::
 
-# 乱数で場所を決める
+# 乱数で場所を決める <Planet :size="52" mood="excited" color="#43a047" />
 
 :: left ::
 
@@ -193,15 +240,23 @@ x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (1
 
 </ScratchBlocks>
 
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
+
 ---
 layout: section
 color: white
 class: section-slide section-clone
 ---
 
-# 3. 風船を次々に出そう
+# 3. 風船を次々に出そう <span class="clone-characters"><IceCream :size="38" mood="happy" color="#ffb300" /><IceCream :size="38" mood="happy" color="#ffb300" /><IceCream :size="38" mood="happy" color="#ffb300" /></span>
 
 クローンは「同じ風船のチームメイト」。役目を分けよう。
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
 
 ---
 layout: two-cols-title
@@ -213,7 +268,7 @@ margin: tight
 
 :: title ::
 
-# クローンで風船を増やす
+# クローンで風船を増やす <span class="clone-characters"><IceCream :size="32" mood="happy" color="#ffb300" /><IceCream :size="32" mood="happy" color="#ffb300" /><IceCream :size="32" mood="happy" color="#ffb300" /></span>
 
 :: left ::
 
@@ -240,15 +295,23 @@ end
 
 </ScratchBlocks>
 
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
+
 ---
 layout: section
 color: white
 class: section-slide section-message
 ---
 
-# 4. 10点でクリアにしよう
+# 4. 10点でクリアにしよう <SpeechBubbleGuy :size="62" mood="happy" color="#ffc107" />
 
 合図を送って、背景を切り替えよう。
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
 
 ---
 layout: two-cols-title
@@ -260,7 +323,7 @@ margin: tight
 
 :: title ::
 
-# メッセージは「別の場所へ送る合図」
+# メッセージは「別の場所へ送る合図」 <SpeechBubbleGuy :size="52" mood="happy" color="#ffc107" />
 
 :: left ::
 
@@ -287,6 +350,10 @@ end
 
 <p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>「クリア」メッセージと背景名を、実際に作成・選択してから動かそう。</p>
 
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
+
 ---
 layout: top-title
 color: white
@@ -298,18 +365,22 @@ color: white
 
 :: content ::
 
-<div class="grid grid-cols-2 gap-5 text-2xl mt-5">
+<div class="completion-grid grid grid-cols-2 gap-5 text-2xl mt-5">
   <div class="p-4 rounded bg-orange-100">✓ 得点が増える</div>
   <div class="p-4 rounded bg-green-100">✓ 違う場所に現れる</div>
   <div class="p-4 rounded bg-amber-100">✓ 風船が次々に出る</div>
   <div class="p-4 rounded bg-yellow-100">✓ 10点でクリアになる</div>
 </div>
 
-<SpeechBubble position="t" color="teal" shape="round" maxWidth="560px">
+<SpeechBubble position="t" color="teal" shape="round" maxWidth="500px">
 
 できたら、となりの人にも一度遊んでもらおう！
 
 </SpeechBubble>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="lovestruck" color="#8d99a6" />
+</div>
 
 ---
 layout: two-cols-title
@@ -328,6 +399,10 @@ align: l-lt-lt
   <li>クリアに必要な得点を変える</li>
   <li>風船が出る間隔を変える</li>
 </ul>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="lovestruck" color="#8d99a6" />
+</div>
 
 :: right ::
 
@@ -357,6 +432,10 @@ color: white
 
 困ったら、「何をしたかったか」を先生や友だちに伝えよう。
 
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="shocked" color="#8d99a6" />
+</div>
+
 ---
 layout: section
 color: white
@@ -368,3 +447,7 @@ class: section-slide section-reflection
 得点・乱数・クローン・メッセージは、ゲームをどう変えた？
 
 次回は、図形と音を組み合わせたプログラミングアートを作ります。
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="72" mood="blissful" color="#8d99a6" />
+</div>
