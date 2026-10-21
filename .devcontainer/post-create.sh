@@ -50,6 +50,12 @@ if command -v locale-gen >/dev/null 2>&1; then
 fi
 
 sudo npm install -g lefthook@latest
+
+# Slidev の export（PDF・PNG）が使う Chromium の実行に必要なシステムのライブラリを入れる。
+# Chromium 本体は npm ci で playwright-chromium が入れる。版をそろえるため、プロジェクトの playwright を使う。
+npm ci --prefix "${SCRIPT_DIR}/.."
+sudo "${SCRIPT_DIR}/../node_modules/.bin/playwright" install-deps chromium
+
 cargo install vtracer
 
 # リポジトリの tmux 設定を $HOME にシンボリックリンクし、tmux から読み込まれるようにする

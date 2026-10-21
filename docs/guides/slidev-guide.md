@@ -180,11 +180,14 @@ npx slidev export courses/scratch-basic/lessons/020-balloon-game/slides.md \
   --output courses/scratch-basic/lessons/020-balloon-game/dist/slides.pdf
 ```
 
-- 出力には Playwright が必要である。現在は `playwright-chromium` を入れていないため、実行すると次のエラーになる。導入は移行作業で行う予定である。
+- 出力には、開発依存の `playwright-chromium` が入れる Chromium を使う。Chromium の実行に必要なシステムのライブラリと日本語のフォント（`fonts-noto-cjk`）は、Dev Container の作成時に入る。
+- 別の環境で次のようなエラーが出る場合は、システムのライブラリが足りない。`sudo npx playwright install-deps chromium` で入れる。
 
   ```text
-  Error: The exporting for Slidev is powered by Playwright, please install it via `npm i -D playwright-chromium`
+  error while loading shared libraries: libnspr4.so: cannot open shared object file
   ```
+
+- 日本語が四角（□）で表示される場合は、日本語のフォントが入っていない。
 
 - `--output` を省くと、実行したディレクトリに `slides-export.pdf` が作られる。必ず `--output` で活動の `dist/` を指定する。
 - 形式は `--format` で選ぶ（`pdf`・`png`・`pptx`・`pptx-editable`・`md`）。`pptx` はページが画像になるため、PowerPoint で文字を編集できない。文字を編集したい場合は `--format pptx-editable` を使う。
