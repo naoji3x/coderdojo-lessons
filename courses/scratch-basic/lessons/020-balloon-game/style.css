@@ -1,0 +1,67 @@
+:root {
+  --balloon-ink: #14213d;
+}
+
+.slidev-layout {
+  color: var(--balloon-ink);
+  font-size: 1.2rem;
+}
+
+.idea-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.idea-card {
+  border-radius: 1rem;
+  min-height: 8.4rem;
+  padding: 1rem 1.25rem;
+}
+
+.idea-card h3 {
+  font-size: 1.55rem;
+  margin: 0 0 0.35rem;
+}
+
+.idea-card p {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.idea-variable {
+  background: #fff0d8;
+  border: 3px solid #ff8c1a;
+}
+
+.idea-random {
+  background: #e9f9ec;
+  border: 3px solid #43a047;
+}
+
+.idea-clone {
+  background: #fff8da;
+  border: 3px solid #ffb300;
+}
+
+.idea-message {
+  background: #fff4ce;
+  border: 3px solid #ffc107;
+}
+
+.device-check {
+  background: #fff8dc;
+  border-left: 0.35rem solid #e0a000;
+  border-radius: 0.35rem;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  margin: 0.65rem 0 0;
+  padding: 0.45rem 0.65rem;
+}
+
+.mission-list li,
+.check-list li {
+  font-size: 1.28rem;
+  line-height: 1.65;
+}
