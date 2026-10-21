@@ -3,8 +3,45 @@
 }
 
 .slidev-layout {
+  background: #fff;
   color: var(--balloon-ink);
   font-size: 1.2rem;
+}
+
+.section-slide {
+  --section-accent: #2680c2;
+}
+
+.section-variable {
+  --section-accent: #ff8c1a;
+}
+
+.section-random {
+  --section-accent: #43a047;
+}
+
+.section-clone {
+  --section-accent: #e89b00;
+}
+
+.section-message {
+  --section-accent: #c99700;
+}
+
+.section-reflection {
+  --section-accent: #7357c7;
+}
+
+.section-slide .slidev-layout.section,
+.slidev-layout.section.section-slide {
+  border-left: 1.1rem solid var(--section-accent);
+  padding-left: 2.3rem;
+}
+
+.section-slide .slidev-layout.section h1,
+.slidev-layout.section.section-slide h1 {
+  border-bottom: 0.22rem solid var(--section-accent);
+  padding-bottom: 0.55rem;
 }
 
 .idea-grid {
