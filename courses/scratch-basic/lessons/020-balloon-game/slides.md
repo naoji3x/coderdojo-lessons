@@ -2,7 +2,7 @@
 theme: neversink
 title: 風船割りゲームを作ろう！
 layout: cover
-color: violet
+color: white
 slide_info: false
 info: |
   Scratchで風船割りゲームを作り、変数・乱数・クローン・メッセージを体験する授業の投影スライド。
@@ -23,7 +23,7 @@ info: |
 
 ---
 layout: top-title-two-cols
-color: violet-light
+color: white
 ---
 
 :: title ::
@@ -48,7 +48,8 @@ color: violet-light
 
 ---
 layout: section
-color: sky-light
+color: white
+class: section-slide section-observe
 ---
 
 # 完成見本を遊んで、
@@ -60,7 +61,7 @@ color: sky-light
 ---
 layout: two-cols-title
 columns: is-6
-color: sky-light
+color: white
 align: l-lt-lt
 ---
 
@@ -90,7 +91,7 @@ align: l-lt-lt
 
 ---
 layout: top-title
-color: navy-light
+color: white
 ---
 
 :: title ::
@@ -108,7 +109,8 @@ color: navy-light
 
 ---
 layout: section
-color: orange-light
+color: white
+class: section-slide section-variable
 ---
 
 # 1. 得点を作ろう
@@ -118,7 +120,7 @@ color: orange-light
 ---
 layout: two-cols-title
 columns: is-5
-color: orange-light
+color: white
 align: l-lt-lt
 margin: tight
 ---
@@ -151,7 +153,8 @@ margin: tight
 
 ---
 layout: section
-color: green-light
+color: white
+class: section-slide section-random
 ---
 
 # 2. 風船の出る場所を変えよう
@@ -161,7 +164,7 @@ color: green-light
 ---
 layout: two-cols-title
 columns: is-5
-color: green-light
+color: white
 align: l-lt-lt
 margin: tight
 ---
@@ -191,7 +194,8 @@ x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (1
 
 ---
 layout: section
-color: amber-light
+color: white
+class: section-slide section-clone
 ---
 
 # 3. 風船を次々に出そう
@@ -201,7 +205,7 @@ color: amber-light
 ---
 layout: two-cols-title
 columns: is-5
-color: amber-light
+color: white
 align: l-lt-lt
 margin: tight
 ---
@@ -237,7 +241,8 @@ end
 
 ---
 layout: section
-color: yellow-light
+color: white
+class: section-slide section-message
 ---
 
 # 4. 10点でクリアにしよう
@@ -247,7 +252,7 @@ color: yellow-light
 ---
 layout: two-cols-title
 columns: is-6
-color: yellow-light
+color: white
 align: l-lt-lt
 margin: tight
 ---
@@ -283,7 +288,7 @@ end
 
 ---
 layout: top-title
-color: teal-light
+color: white
 ---
 
 :: title ::
@@ -308,7 +313,7 @@ color: teal-light
 ---
 layout: two-cols-title
 columns: is-6
-color: pink-light
+color: white
 align: l-lt-lt
 ---
 
@@ -332,7 +337,7 @@ align: l-lt-lt
 
 ---
 layout: top-title
-color: rose-light
+color: white
 ---
 
 :: title ::
@@ -353,7 +358,8 @@ color: rose-light
 
 ---
 layout: section
-color: violet-light
+color: white
+class: section-slide section-reflection
 ---
 
 # ふりかえり

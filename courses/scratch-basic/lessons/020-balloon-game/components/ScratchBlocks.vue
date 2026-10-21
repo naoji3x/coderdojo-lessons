@@ -59,7 +59,11 @@ figcaption {
 }
 
 .scratchblocks-source :deep(pre) {
+  background: transparent;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
   margin: 0;
+  padding: 0.35rem;
 }
 
 .scratch-blocks :deep(.scratchblocks svg) {
