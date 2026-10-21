@@ -9,6 +9,8 @@ info: |
   Scratchで風船割りゲームを作り、変数・乱数・クローン・メッセージを体験する授業の投影スライド。
 ---
 
+<!-- markdownlint-disable MD003 MD022 -->
+
 <style src="./style.css"></style>
 
 # 風船割りゲームを作ろう！
