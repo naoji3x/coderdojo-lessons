@@ -5,127 +5,359 @@ info: |
   Scratchで風船割りゲームを作り、変数・乱数・クローン・メッセージを体験する授業の投影スライド。
 ---
 
+<style src="./style.css"></style>
+
+---
+
+layout: cover
+color: violet
+slide_info: false
+---
+
 # 風船割りゲームを作ろう！
 
-変数・乱数・クローン・メッセージでゲームを作ろう
+**第2回｜45分**
+
+変数・乱数・クローン・メッセージを組み合わせて、
+自分だけの「遊べる仕組み」を作ろう。
+
+:: note ::
+
+小さく作る → 動かす → 直す。プログラマーの考え方で進もう！
 
 ---
 
-## 今日のめあて
+layout: top-title-two-cols
+color: violet-light
+---
 
-風船をクリックして得点を集めるゲームを作ろう。
+:: title ::
 
-- 風船を割ると得点が増える
-- 風船が次々に現れる
-- 10点でクリア画面になる
+# 今日のめあて
+
+:: left ::
+
+<SpeechBubble position="r" color="violet" shape="round" maxWidth="390px">
+
+風船をクリックして、**得点を集めるゲーム**を作ろう。
+
+</SpeechBubble>
+
+:: right ::
+
+<ul class="check-list">
+  <li>風船を割ると得点が増える</li>
+  <li>風船がちがう場所に現れる</li>
+  <li>10点でクリア画面になる</li>
+</ul>
 
 ---
 
-## 完成見本を見てみよう
+layout: section
+color: sky-light
+---
 
-遊びながら、次のことを探そう。
+# 完成見本を遊んで、
 
-1. 風船を割ると、どこが変わる？
-2. 風船は、毎回同じ場所に出る？
-3. 10点になると、何が起きる？
+# ゲームのしかけを見つけよう
+
+<div class="text-xl mt-6">「何が変わった？」を言葉にできたら、作るヒントになる。</div>
 
 ---
 
-## 今日使う4つの考え方
+layout: two-cols-title
+columns: is-6
+color: sky-light
+align: l-lt-lt
+---
 
-| 考え方     | ゲームでの役目         |
-| ---------- | ---------------------- |
-| 変数       | 得点を数える           |
-| 乱数       | 風船が出る場所を変える |
-| クローン   | 同じ風船を増やす       |
-| メッセージ | クリアを知らせる       |
+:: title ::
+
+# 見つけるヒント
+
+:: left ::
+
+## 風船を割ると？
+
+<StickyNote color="orange-light" width="100%" title="観察 1">
+
+どこの数字が変わる？
+
+</StickyNote>
+
+:: right ::
+
+## 10点になると？
+
+<StickyNote color="yellow-light" width="100%" title="観察 2">
+
+画面はどう変わる？
+
+</StickyNote>
 
 ---
 
-## 1. 得点を作ろう
+layout: top-title
+color: navy-light
+---
 
-1. 得点を0から始める
-2. 風船をクリックしたら得点を1増やす
-3. 旗から動かして、得点が増えるか確かめる
+:: title ::
 
-<v-click>
+# 今日使う4つの考え方
 
-大切なのは、1つ作ったらすぐに動かしてみること。
+:: content ::
 
-</v-click>
+<div class="idea-grid">
+  <div class="idea-card idea-variable"><h3>1. 変数</h3><p>得点を数える、ゲームの記録係。</p></div>
+  <div class="idea-card idea-random"><h3>2. 乱数</h3><p>風船の場所を毎回変える、びっくり係。</p></div>
+  <div class="idea-card idea-clone"><h3>3. クローン</h3><p>同じ風船を増やす、コピー係。</p></div>
+  <div class="idea-card idea-message"><h3>4. メッセージ</h3><p>クリアを伝える、合図係。</p></div>
+</div>
 
 ---
 
-## 2. 風船の出る場所を変えよう
+layout: section
+color: orange-light
+---
 
-乱数を使うと、風船が出る場所が毎回変わる。
+# 1. 得点を作ろう
 
-- 何回か旗を押して見比べよう
-- 数字を変える前に、今の動きを見ておこう
-- 1つ変えたら、もう一度動かそう
+風船を割った数を、見えるルールにしよう。
 
 ---
 
-## 3. 風船を次々に出そう
+layout: two-cols-title
+columns: is-5
+color: orange-light
+align: l-lt-lt
+margin: tight
+---
 
-クローンは、同じ風船をコピーして働かせる仕組み。
+:: title ::
 
-- 元の風船：新しい風船を出す役
-- コピーされた風船：画面に現れてクリックされる役
-- クリックされた風船：得点を増やして消える役
+# 得点は「変数」で数える
+
+:: left ::
+
+1. 旗を押したら、得点を0にする
+2. 風船をクリックしたら、1増やす
+3. すぐ旗から動かして確かめる
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ブロック名と「得点」変数の選び方は、授業用端末で確認しよう。</p>
+
+:: right ::
+
+<ScratchBlocks label="得点を始める・増やすブロック" :scale="0.82">
+緑の旗が押されたとき
+[得点 v] を (0) にする
+
+このスプライトが押されたとき
+[得点 v] を (1) ずつ変える
+</ScratchBlocks>
 
 ---
 
-## 4. 10点でクリアにしよう
+layout: section
+color: green-light
+---
 
-得点が10になったら、クリアを知らせよう。
+# 2. 風船の出る場所を変えよう
 
-1. 得点を確かめる
-2. クリアのメッセージを送る
-3. メッセージを受け取ったら背景を切り替える
+同じ場所ばかりではないから、ゲームがもっと楽しくなる。
 
 ---
 
-## ここまでできたら標準完成！
+layout: two-cols-title
+columns: is-5
+color: green-light
+align: l-lt-lt
+margin: tight
+---
 
-- 得点が増える
-- 風船が違う場所に現れる
-- 風船が次々に出る
-- 10点でクリア画面になる
+:: title ::
 
-できたら、隣の人にも一度遊んでもらおう。
+# 乱数で場所を決める
+
+:: left ::
+
+- 乱数は、決めた範囲から数字をえらぶ仕組み
+- x座標とy座標の両方を変える
+- 数字を変えたら、もう一度遊んで比べよう
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>座標の範囲とブロックの入れ方は、完成見本で安全な範囲を確認しよう。</p>
+
+:: right ::
+
+<ScratchBlocks label="ランダムな場所へ行くブロック" :scale="0.7">
+緑の旗が押されたとき
+x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (140) までの乱数) にする
+</ScratchBlocks>
 
 ---
 
-## 発展ミッション
+layout: section
+color: amber-light
+---
 
-好きなものを1つ選ぼう。
+# 3. 風船を次々に出そう
 
-- クリアに必要な得点を変える
-- 風船が出る間隔を変える
-- クリア画面の表示を工夫する
-- ゲームのルールを変えて、遊び方を説明する
+クローンは「同じ風船のチームメイト」。役目を分けよう。
 
 ---
 
-## うまくいかないときは
+layout: two-cols-title
+columns: is-5
+color: amber-light
+align: l-lt-lt
+margin: tight
+---
 
-- 旗から始めている？
-- まず1個の風船で動きを確かめた？
-- 得点が0から始まっている？
-- 1つ変えたあとに動かしてみた？
+:: title ::
 
-困ったら、何をしたかったかを先生や友だちに伝えよう。
+# クローンで風船を増やす
+
+:: left ::
+
+- 元の風船：新しい風船を出す係
+- クローン：画面に現れてクリックされる係
+- 割れた風船：仕事が終わったら消える係
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>クローンの作成間隔と、消すタイミングは完成見本で確認しよう。</p>
+
+:: right ::
+
+<ScratchBlocks label="クローンを作る・動き始めるブロック" :scale="0.7">
+緑の旗が押されたとき
+ずっと
+  [自分自身 v] のクローンを作る
+  (1) 秒待つ
+end
+
+クローンされたとき
+表示する
+</ScratchBlocks>
 
 ---
 
-## ふりかえり
+layout: section
+color: yellow-light
+---
 
-今日、どんな工夫をした？
+# 4. 10点でクリアにしよう
 
-- 得点は何を数えていた？
-- 乱数で何が変わった？
-- クローンはどんな仕事をした？
-- 次に変えてみたいことは？
+合図を送って、背景を切り替えよう。
+
+---
+
+layout: two-cols-title
+columns: is-6
+color: yellow-light
+align: l-lt-lt
+margin: tight
+---
+
+:: title ::
+
+# メッセージは「別の場所へ送る合図」
+
+:: left ::
+
+<ScratchBlocks label="10点で「クリア」を送るブロック" :scale="0.64">
+もし &lt;([得点 v]) = (10)&gt; なら
+  [クリア v] を送る
+end
+</ScratchBlocks>
+
+:: right ::
+
+<ScratchBlocks label="メッセージを受けて背景を変えるブロック" :scale="0.64">
+[クリア v] を受け取ったとき
+背景を [クリア v] にする
+</ScratchBlocks>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>「クリア」メッセージと背景名を、実際に作成・選択してから動かそう。</p>
+
+---
+
+layout: top-title
+color: teal-light
+---
+
+:: title ::
+
+# ここまでできたら標準完成！
+
+:: content ::
+
+<div class="grid grid-cols-2 gap-5 text-2xl mt-5">
+  <div class="p-4 rounded bg-orange-100">✓ 得点が増える</div>
+  <div class="p-4 rounded bg-green-100">✓ 違う場所に現れる</div>
+  <div class="p-4 rounded bg-amber-100">✓ 風船が次々に出る</div>
+  <div class="p-4 rounded bg-yellow-100">✓ 10点でクリアになる</div>
+</div>
+
+<SpeechBubble position="t" color="teal" shape="round" maxWidth="560px">
+
+できたら、となりの人にも一度遊んでもらおう！
+
+</SpeechBubble>
+
+---
+
+layout: two-cols-title
+columns: is-6
+color: pink-light
+align: l-lt-lt
+---
+
+:: title ::
+
+# 発展ミッション
+
+:: left ::
+
+<ul class="mission-list">
+  <li>クリアに必要な得点を変える</li>
+  <li>風船が出る間隔を変える</li>
+</ul>
+
+:: right ::
+
+<ul class="mission-list">
+  <li>クリア画面を工夫する</li>
+  <li>自分のゲームのルールを説明する</li>
+</ul>
+
+---
+
+layout: top-title
+color: rose-light
+---
+
+:: title ::
+
+# うまくいかないときは
+
+:: content ::
+
+<Admonition title="デバッグの合言葉" color="rose-light" custom="text-xl">
+
+**1つ変えたら、すぐ動かす。**
+
+旗から始めた？　得点は0から？　まず1個の風船で動きを確かめた？
+
+</Admonition>
+
+困ったら、「何をしたかったか」を先生や友だちに伝えよう。
+
+---
+
+layout: section
+color: violet-light
+---
+
+# ふりかえり
+
+得点・乱数・クローン・メッセージは、ゲームをどう変えた？
 
 次回は、図形と音を組み合わせたプログラミングアートを作ります。
