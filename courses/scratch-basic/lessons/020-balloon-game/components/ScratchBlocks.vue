@@ -50,7 +50,7 @@ onMounted(async () => {
 figcaption {
   margin-bottom: 0.4rem;
   color: #4a5568;
-  font-size: 0.78rem;
+  font-size: 1.2rem;
   font-weight: 700;
 }
 

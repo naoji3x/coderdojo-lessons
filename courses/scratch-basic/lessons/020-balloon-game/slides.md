@@ -9,22 +9,23 @@ info: |
   Scratchで風船割りゲームを作り、変数・乱数・クローン・メッセージを体験する授業の投影スライド。
 ---
 
+<!-- markdownlint-disable MD003 MD022 -->
+
 <style src="./style.css"></style>
 
 # 風船割りゲームを作ろう！
 
 **第2回｜45分**
 
-変数・乱数・クローン・メッセージを組み合わせて、
-自分だけの「遊べる仕組み」を作ろう。
+変数・乱数・クローン・メッセージを組み合わせて、<br/>自分だけの「遊べる仕組み」を作ろう。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="excited" color="#8d99a6" />
+  <Cat :size="112" mood="excited" color="#8d99a6" />
 </div>
 
 :: note ::
 
-小さく作る → 動かす → 直す。プログラマーの考え方で進もう！
+小さく作る → 動かす → 直す。
 
 ---
 layout: top-title-two-cols
@@ -52,7 +53,7 @@ color: white
 </ul>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="excited" color="#8d99a6" />
+  <Cat :size="112" mood="excited" color="#8d99a6" />
 </div>
 
 ---
@@ -68,7 +69,7 @@ class: section-slide section-observe
 <div class="text-xl mt-6">「何が変わった？」を言葉にできたら、作るヒントになる。</div>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="happy" color="#8d99a6" />
+  <Cat :size="112" mood="happy" color="#8d99a6" />
 </div>
 
 ---
@@ -93,7 +94,7 @@ align: l-lt-lt
 </StickyNote>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="happy" color="#8d99a6" />
+  <Cat :size="112" mood="happy" color="#8d99a6" />
 </div>
 
 :: right ::
@@ -140,7 +141,7 @@ color: white
 </div>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -154,7 +155,7 @@ class: section-slide section-variable
 風船を割った数を、見えるルールにしよう。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -192,7 +193,7 @@ margin: tight
 </ScratchBlocks>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -206,7 +207,7 @@ class: section-slide section-random
 同じ場所ばかりではないから、ゲームがもっと楽しくなる。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -241,7 +242,7 @@ x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (1
 </ScratchBlocks>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -255,7 +256,7 @@ class: section-slide section-clone
 クローンは「同じ風船のチームメイト」。役目を分けよう。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -296,7 +297,7 @@ end
 </ScratchBlocks>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -310,7 +311,7 @@ class: section-slide section-message
 合図を送って、背景を切り替えよう。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -351,7 +352,7 @@ end
 <p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>「クリア」メッセージと背景名を、実際に作成・選択してから動かそう。</p>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
 
 ---
@@ -372,14 +373,14 @@ color: white
   <div class="p-4 rounded bg-yellow-100">✓ 10点でクリアになる</div>
 </div>
 
-<SpeechBubble position="t" color="teal" shape="round" maxWidth="500px">
+<SpeechBubble position="t" color="teal" shape="round" maxWidth="720px">
 
 できたら、となりの人にも一度遊んでもらおう！
 
 </SpeechBubble>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="lovestruck" color="#8d99a6" />
+  <Cat :size="112" mood="lovestruck" color="#8d99a6" />
 </div>
 
 ---
@@ -401,7 +402,7 @@ align: l-lt-lt
 </ul>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="lovestruck" color="#8d99a6" />
+  <Cat :size="112" mood="lovestruck" color="#8d99a6" />
 </div>
 
 :: right ::
@@ -433,7 +434,7 @@ color: white
 困ったら、「何をしたかったか」を先生や友だちに伝えよう。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="shocked" color="#8d99a6" />
+  <Cat :size="112" mood="shocked" color="#8d99a6" />
 </div>
 
 ---
@@ -449,5 +450,5 @@ class: section-slide section-reflection
 次回は、図形と音を組み合わせたプログラミングアートを作ります。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="72" mood="blissful" color="#8d99a6" />
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
 </div>
