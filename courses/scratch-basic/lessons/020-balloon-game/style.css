@@ -61,6 +61,31 @@
   margin: 0 0 0.35rem;
 }
 
+.idea-card-heading {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.idea-card-heading h3 {
+  margin-bottom: 0.35rem;
+}
+
+.clone-characters {
+  align-items: end;
+  display: inline-flex;
+  gap: 0.1rem;
+  vertical-align: middle;
+}
+
+.teacher-cat {
+  position: absolute;
+  right: 18px;
+  bottom: 14px;
+  line-height: 0;
+  z-index: 2;
+}
+
 .idea-card p {
   font-size: 1.05rem;
   line-height: 1.35;
@@ -101,4 +126,12 @@
 .check-list li {
   font-size: 1.28rem;
   line-height: 1.65;
+}
+
+.completion-grid {
+  margin-right: 5.5rem;
+}
+
+.completion-grid + .speech-bubble {
+  margin-top: 2.75rem;
 }
