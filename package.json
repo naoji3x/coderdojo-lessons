@@ -17,6 +17,8 @@
     "@types/node": "^26.6.2",
     "lefthook": "^2.2.2",
     "prettier": "^3.9.10",
+    "scratchblocks": "^3.7.1",
+    "slidev-theme-neversink": "^0.4.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   }

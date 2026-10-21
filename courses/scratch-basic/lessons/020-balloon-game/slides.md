@@ -1,5 +1,5 @@
 ---
-theme: default
+theme: neversink
 title: 風船割りゲームを作ろう！
 info: |
   Scratchで風船割りゲームを作り、変数・乱数・クローン・メッセージを体験する授業の投影スライド。
