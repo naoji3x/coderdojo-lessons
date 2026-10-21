@@ -99,8 +99,44 @@ npx slidev courses/scratch-basic/lessons/020-balloon-game/slides.md
 | 発表者用の画面 | `http://localhost:3030/presenter/` |
 | 一覧           | `http://localhost:3030/overview/`  |
 
-Dev Container の中で起動した場合は、VS Code のポート転送でホストのブラウザから開ける。
 終了は `Ctrl+C` で行う。
+
+### 4.1. VS Code から使う場合
+
+Dev Container の中で起動した場合も、VS Code のポート転送でホストのブラウザから `http://localhost:3030/` を開ける。
+VS Code はコンテナの中の `localhost` へ直接つなぐため、追加の設定はいらない。
+
+### 4.2. tmux や SSH から使う場合
+
+VS Code を通さずに、tmux や SSH で入ったターミナルから起動した場合は、次の3つがそろわないとブラウザから開けない。
+
+1. **Slidev をすべてのアドレスで待ち受けさせる。** `--remote` を付けて起動する。
+
+   ```bash
+   npx slidev courses/scratch-basic/lessons/020-balloon-game/slides.md --remote
+   ```
+
+   - 付けない場合、Slidev はコンテナの中の `localhost`（`127.0.0.1` や `[::1]`）でしか待ち受けない。
+     Docker のポート公開はコンテナのネットワークインターフェースへ転送するため、届かない。
+   - `--remote` を付けると `0.0.0.0` で待ち受ける。待ち受けるアドレスは `--bind` で変えられる。
+   - `--remote` は Slidev のリモート操作も有効にするため、URL を開ける人なら誰でも発表者用の画面を操作できる。
+     共有のネットワークでは `--remote <パスワード>` でパスワードを設定する。
+
+2. **コンテナのポートをホストへ公開する。** `devcontainer.json` の `appPort` に `3030` を指定する。
+   - `appPort` はコンテナを作るときにだけ反映されるため、追加・変更した後はコンテナを作り直す。
+   - 公開されているかは、ホストで `docker ps` を実行し、PORTS 欄に `0.0.0.0:3030->3030/tcp` があるかで確かめる。
+   - `portsAttributes` は VS Code の設定のため、VS Code を使わない場合は効かない。
+
+3. **ブラウザで正しいアドレスを開く。** 別の PC から SSH でホストへつないでいる場合、その PC の `localhost` はホストではない。次のどちらかで開く。
+   - `http://<ホストの IP アドレス>:3030/` を開く。ホストのファイアウォールで `3030` 番ポートを許可しておく。
+   - SSH でポートを転送してつなぎ、その PC で `http://localhost:3030/` を開く。
+
+     ```bash
+     ssh -L 3030:localhost:3030 <ユーザー>@<ホスト>
+     ```
+
+待ち受けているアドレスは、コンテナの中で `ss -ltn | grep 3030` を実行すると分かる。
+`[::1]:3030` や `127.0.0.1:3030` なら `--remote` が付いていない。`0.0.0.0:3030` や `*:3030` なら外から届く。
 
 ## 5. ビルドする
 
