@@ -1,5 +1,6 @@
 ---
 theme: neversink
+colorSchema: light
 title: 風船割りゲームを作ろう！
 layout: cover
 color: white
