@@ -1,18 +1,14 @@
 ---
 theme: neversink
 title: 風船割りゲームを作ろう！
+layout: cover
+color: violet
+slide_info: false
 info: |
   Scratchで風船割りゲームを作り、変数・乱数・クローン・メッセージを体験する授業の投影スライド。
 ---
 
 <style src="./style.css"></style>
-
----
-
-layout: cover
-color: violet
-slide_info: false
----
 
 # 風船割りゲームを作ろう！
 
@@ -26,7 +22,6 @@ slide_info: false
 小さく作る → 動かす → 直す。プログラマーの考え方で進もう！
 
 ---
-
 layout: top-title-two-cols
 color: violet-light
 ---
@@ -52,7 +47,6 @@ color: violet-light
 </ul>
 
 ---
-
 layout: section
 color: sky-light
 ---
@@ -64,7 +58,6 @@ color: sky-light
 <div class="text-xl mt-6">「何が変わった？」を言葉にできたら、作るヒントになる。</div>
 
 ---
-
 layout: two-cols-title
 columns: is-6
 color: sky-light
@@ -96,7 +89,6 @@ align: l-lt-lt
 </StickyNote>
 
 ---
-
 layout: top-title
 color: navy-light
 ---
@@ -115,7 +107,6 @@ color: navy-light
 </div>
 
 ---
-
 layout: section
 color: orange-light
 ---
@@ -125,7 +116,6 @@ color: orange-light
 風船を割った数を、見えるルールにしよう。
 
 ---
-
 layout: two-cols-title
 columns: is-5
 color: orange-light
@@ -148,15 +138,18 @@ margin: tight
 :: right ::
 
 <ScratchBlocks label="得点を始める・増やすブロック" :scale="0.82">
+
+```text
 緑の旗が押されたとき
 [得点 v] を (0) にする
 
 このスプライトが押されたとき
 [得点 v] を (1) ずつ変える
+```
+
 </ScratchBlocks>
 
 ---
-
 layout: section
 color: green-light
 ---
@@ -166,7 +159,6 @@ color: green-light
 同じ場所ばかりではないから、ゲームがもっと楽しくなる。
 
 ---
-
 layout: two-cols-title
 columns: is-5
 color: green-light
@@ -189,12 +181,15 @@ margin: tight
 :: right ::
 
 <ScratchBlocks label="ランダムな場所へ行くブロック" :scale="0.7">
+
+```text
 緑の旗が押されたとき
 x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (140) までの乱数) にする
+```
+
 </ScratchBlocks>
 
 ---
-
 layout: section
 color: amber-light
 ---
@@ -204,7 +199,6 @@ color: amber-light
 クローンは「同じ風船のチームメイト」。役目を分けよう。
 
 ---
-
 layout: two-cols-title
 columns: is-5
 color: amber-light
@@ -227,6 +221,8 @@ margin: tight
 :: right ::
 
 <ScratchBlocks label="クローンを作る・動き始めるブロック" :scale="0.7">
+
+```text
 緑の旗が押されたとき
 ずっと
   [自分自身 v] のクローンを作る
@@ -235,10 +231,11 @@ end
 
 クローンされたとき
 表示する
+```
+
 </ScratchBlocks>
 
 ---
-
 layout: section
 color: yellow-light
 ---
@@ -248,7 +245,6 @@ color: yellow-light
 合図を送って、背景を切り替えよう。
 
 ---
-
 layout: two-cols-title
 columns: is-6
 color: yellow-light
@@ -263,22 +259,29 @@ margin: tight
 :: left ::
 
 <ScratchBlocks label="10点で「クリア」を送るブロック" :scale="0.64">
-もし &lt;([得点 v]) = (10)&gt; なら
+
+```text
+もし &lt;(得点) = (10)&gt; なら
   [クリア v] を送る
 end
+```
+
 </ScratchBlocks>
 
 :: right ::
 
 <ScratchBlocks label="メッセージを受けて背景を変えるブロック" :scale="0.64">
+
+```text
 [クリア v] を受け取ったとき
 背景を [クリア v] にする
+```
+
 </ScratchBlocks>
 
 <p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>「クリア」メッセージと背景名を、実際に作成・選択してから動かそう。</p>
 
 ---
-
 layout: top-title
 color: teal-light
 ---
@@ -303,7 +306,6 @@ color: teal-light
 </SpeechBubble>
 
 ---
-
 layout: two-cols-title
 columns: is-6
 color: pink-light
@@ -329,7 +331,6 @@ align: l-lt-lt
 </ul>
 
 ---
-
 layout: top-title
 color: rose-light
 ---
@@ -351,7 +352,6 @@ color: rose-light
 困ったら、「何をしたかったか」を先生や友だちに伝えよう。
 
 ---
-
 layout: section
 color: violet-light
 ---

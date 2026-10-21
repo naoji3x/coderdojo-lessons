@@ -19,13 +19,17 @@ onMounted(async () => {
     import("scratchblocks"),
     import("scratchblocks/locales/ja.json"),
   ]);
+  const sourceElement = source.value.querySelector("pre");
+
+  if (!sourceElement) return;
+
   const targetId = `scratchblocks-${crypto.randomUUID()}`;
 
   scratchblocks.loadLanguages({ ja });
-  source.value.id = targetId;
+  sourceElement.id = targetId;
   scratchblocks.renderMatching(`#${targetId}`, {
     style: "scratch3",
-    languages: ["ja"],
+    languages: ["ja", "en"],
     scale: props.scale,
   });
 });
@@ -34,7 +38,7 @@ onMounted(async () => {
 <template>
   <figure class="scratch-blocks">
     <figcaption>{{ label }}</figcaption>
-    <pre ref="source" class="scratchblocks-source"><slot /></pre>
+    <div ref="source" class="scratchblocks-source"><slot /></div>
   </figure>
 </template>
 
@@ -52,7 +56,10 @@ figcaption {
 
 .scratchblocks-source {
   margin: 0;
-  white-space: pre-wrap;
+}
+
+.scratchblocks-source :deep(pre) {
+  margin: 0;
 }
 
 .scratch-blocks :deep(.scratchblocks svg) {
