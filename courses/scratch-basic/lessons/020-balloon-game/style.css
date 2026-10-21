@@ -8,6 +8,40 @@
   font-size: 1.2rem;
 }
 
+/*
+ * 本文の文字を教室の後ろから読める大きさにする。
+ * 見出しは .slidev-layout の文字サイズを基準に em で決まるため、基準は変えない。
+ */
+.slidev-layout p,
+.slidev-layout li,
+.slidev-layout .text-xl {
+  font-size: 1.8rem;
+}
+
+.slidev-layout ul li,
+.slidev-layout ol li {
+  line-height: 1.45;
+  margin-top: 0.35em;
+  margin-bottom: 0.35em;
+}
+
+.slidev-layout.cover p {
+  font-size: 1.55rem;
+}
+
+.slidev-layout.cover .note,
+.slidev-layout.cover .note p {
+  font-size: 1.35rem;
+}
+
+.slidev-layout .speech-bubble p {
+  font-size: 1.7rem;
+}
+
+.slidev-layout .sticky-note p {
+  font-size: 1.7rem;
+}
+
 .section-slide {
   --section-accent: #2680c2;
 }
@@ -44,6 +78,12 @@
   padding-bottom: 0.55rem;
 }
 
+/* 章の扉で、見出しの下線と説明文の間をあける */
+.section-slide .slidev-layout.section h1 + p,
+.slidev-layout.section.section-slide h1 + p {
+  margin-top: 1.4rem;
+}
+
 .idea-grid {
   display: grid;
   gap: 0.8rem;
@@ -52,8 +92,8 @@
 
 .idea-card {
   border-radius: 1rem;
-  min-height: 8.4rem;
-  padding: 1rem 1.25rem;
+  min-height: 7rem;
+  padding: 0.75rem 1.25rem;
 }
 
 .idea-card h3 {
@@ -87,7 +127,7 @@
 }
 
 .idea-card p {
-  font-size: 1.05rem;
+  font-size: 1.6rem;
   line-height: 1.35;
   margin: 0;
 }
@@ -112,11 +152,11 @@
   border: 3px solid #ffc107;
 }
 
-.device-check {
+p.device-check {
   background: #fff8dc;
   border-left: 0.35rem solid #e0a000;
   border-radius: 0.35rem;
-  font-size: 0.88rem;
+  font-size: 1.3rem;
   line-height: 1.35;
   margin: 0.65rem 0 0;
   padding: 0.45rem 0.65rem;
@@ -124,12 +164,16 @@
 
 .mission-list li,
 .check-list li {
-  font-size: 1.28rem;
+  font-size: 1.9rem;
   line-height: 1.65;
 }
 
 .completion-grid {
   margin-right: 5.5rem;
+}
+
+.completion-grid > div {
+  font-size: 1.8rem;
 }
 
 .completion-grid + .speech-bubble {
