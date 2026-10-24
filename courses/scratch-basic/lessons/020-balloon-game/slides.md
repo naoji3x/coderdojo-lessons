@@ -11,8 +11,6 @@ info: |
 
 <!-- markdownlint-disable MD003 MD022 -->
 
-<style src="./style.css"></style>
-
 # 風船割りゲームを作ろう！
 
 **第2回｜45分**

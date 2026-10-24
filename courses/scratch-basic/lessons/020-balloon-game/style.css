@@ -25,12 +25,14 @@
   margin-bottom: 0.35em;
 }
 
-.slidev-layout.cover p {
+/* neversink の表紙のレイアウト（layouts/cover.vue）にも同じ強さの規則があり、後から読み込まれて勝つ。
+   class を重ねて、テーマより強くする。 */
+.slidev-layout.cover.cover p {
   font-size: 1.55rem;
 }
 
-.slidev-layout.cover .note,
-.slidev-layout.cover .note p {
+.slidev-layout.cover.cover .note,
+.slidev-layout.cover.cover .note p {
   font-size: 1.35rem;
 }
 
