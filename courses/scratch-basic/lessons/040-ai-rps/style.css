@@ -1,0 +1,170 @@
+:root {
+  --ai-rps-ink: #14213d;
+}
+
+.slidev-layout {
+  background: #fff;
+  color: var(--ai-rps-ink);
+  font-size: 1.2rem;
+}
+
+/*
+ * 本文の文字を教室の後ろから読める大きさにする。
+ * 見出しは .slidev-layout の文字サイズを基準に em で決まるため、基準は変えない。
+ */
+.slidev-layout p,
+.slidev-layout li,
+.slidev-layout .text-xl {
+  font-size: 1.8rem;
+}
+
+.slidev-layout ul li,
+.slidev-layout ol li {
+  line-height: 1.45;
+  margin-top: 0.35em;
+  margin-bottom: 0.35em;
+}
+
+/* neversink の表紙のレイアウト（layouts/cover.vue）にも同じ強さの規則があり、後から読み込まれて勝つ。
+   class を重ねて、テーマより強くする。 */
+.slidev-layout.cover.cover h1 {
+  font-size: 3.1rem;
+}
+
+.slidev-layout.cover.cover p {
+  font-size: 1.55rem;
+}
+
+.slidev-layout.cover.cover .note,
+.slidev-layout.cover.cover .note p {
+  font-size: 1.35rem;
+}
+
+.slidev-layout .speech-bubble p {
+  font-size: 1.7rem;
+}
+
+.slidev-layout .sticky-note p {
+  font-size: 1.7rem;
+}
+
+.section-slide {
+  --section-accent: #2680c2;
+}
+
+.section-observe {
+  --section-accent: #2680c2;
+}
+
+.section-setup {
+  --section-accent: #00897b;
+}
+
+.section-train {
+  --section-accent: #ff8c1a;
+}
+
+.section-judge {
+  --section-accent: #43a047;
+}
+
+.section-reflection {
+  --section-accent: #7357c7;
+}
+
+.section-slide .slidev-layout.section,
+.slidev-layout.section.section-slide {
+  border-left: 1.1rem solid var(--section-accent);
+  padding-left: 2.3rem;
+}
+
+.section-slide .slidev-layout.section h1,
+.slidev-layout.section.section-slide h1 {
+  border-bottom: 0.22rem solid var(--section-accent);
+  padding-bottom: 0.55rem;
+}
+
+/* 章の扉で、見出しの下線と説明文の間をあける */
+.section-slide .slidev-layout.section h1 + p,
+.slidev-layout.section.section-slide h1 + p {
+  margin-top: 1.4rem;
+}
+
+.idea-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.idea-card {
+  border-radius: 1rem;
+  min-height: 7rem;
+  padding: 0.75rem 1.25rem;
+}
+
+.idea-card h3 {
+  font-size: 1.55rem;
+  margin: 0 0 0.35rem;
+}
+
+.idea-card p {
+  font-size: 1.6rem;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.idea-ai {
+  background: #e0f2f1;
+  border: 3px solid #00897b;
+}
+
+.idea-train {
+  background: #fff0d8;
+  border: 3px solid #ff8c1a;
+}
+
+.idea-judge {
+  background: #e9f9ec;
+  border: 3px solid #43a047;
+}
+
+.idea-restart {
+  background: #fff8da;
+  border: 3px solid #ffb300;
+}
+
+.teacher-cat {
+  position: absolute;
+  right: 18px;
+  bottom: 14px;
+  line-height: 0;
+  z-index: 2;
+}
+
+p.device-check {
+  background: #fff8dc;
+  border-left: 0.35rem solid #e0a000;
+  border-radius: 0.35rem;
+  font-size: 1.3rem;
+  line-height: 1.35;
+  margin: 0.65rem 0 0;
+  padding: 0.45rem 0.65rem;
+}
+
+.mission-list li,
+.check-list li {
+  font-size: 1.9rem;
+  line-height: 1.65;
+}
+
+.completion-grid {
+  margin-right: 5.5rem;
+}
+
+.completion-grid > div {
+  font-size: 1.8rem;
+}
+
+.completion-grid + .speech-bubble {
+  margin-top: 2.75rem;
+}
