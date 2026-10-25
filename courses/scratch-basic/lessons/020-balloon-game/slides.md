@@ -117,20 +117,20 @@ color: white
 :: content ::
 
 <div class="idea-grid">
-  <div class="idea-card idea-variable">
-    <div class="idea-card-heading"><h3>1. 変数</h3><BackPack :size="58" mood="happy" color="#ff8c1a" /></div>
-    <p>得点を数える、ゲームの記録係。</p>
-  </div>
   <div class="idea-card idea-random">
-    <div class="idea-card-heading"><h3>2. 乱数</h3><Planet :size="58" mood="excited" color="#43a047" /></div>
+    <div class="idea-card-heading"><h3>1. 乱数</h3><Planet :size="58" mood="excited" color="#43a047" /></div>
     <p>風船の場所を毎回変える、びっくり係。</p>
   </div>
   <div class="idea-card idea-clone">
     <div class="idea-card-heading">
-      <h3>3. クローン</h3>
+      <h3>2. クローン</h3>
       <span class="clone-characters"><IceCream :size="32" mood="happy" color="#ffb300" /><IceCream :size="32" mood="happy" color="#ffb300" /><IceCream :size="32" mood="happy" color="#ffb300" /></span>
     </div>
     <p>同じ風船を増やす、コピー係。</p>
+  </div>
+  <div class="idea-card idea-variable">
+    <div class="idea-card-heading"><h3>3. 変数</h3><BackPack :size="58" mood="happy" color="#ff8c1a" /></div>
+    <p>得点を数える、ゲームの記録係。</p>
   </div>
   <div class="idea-card idea-message">
     <div class="idea-card-heading"><h3>4. メッセージ</h3><SpeechBubbleGuy :size="58" mood="happy" color="#ffc107" /></div>
@@ -145,66 +145,10 @@ color: white
 ---
 layout: section
 color: white
-class: section-slide section-variable
----
-
-# 1. 得点を作ろう <BackPack :size="62" mood="happy" color="#ff8c1a" />
-
-風船を割った数を、見えるルールにしよう。
-
-<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="112" mood="blissful" color="#8d99a6" />
-</div>
-
----
-layout: two-cols-title
-columns: is-5
-color: white
-align: l-lt-lt
-margin: tight
----
-
-:: title ::
-
-# 得点は「変数」で数える <BackPack :size="52" mood="happy" color="#ff8c1a" />
-
-:: left ::
-
-1. 旗で得点を0にし、開始の背景へ戻す
-2. クローンをクリックしたら、得点を1増やして消す
-3. 旗から動かして確かめる
-
-**改造してみよう：** 得点の表示や、1回に増える数を変えるとどうなる？
-
-:: right ::
-
-<ScratchBlocks label="得点を始める・増やすブロック" :scale="0.82">
-
-```text
-緑の旗が押されたとき
-[得点 v] を (0) にする
-背景を [開始 v] にする
-
-このスプライトが押されたとき
-[得点 v] を (1) ずつ変える
-このクローンを削除する
-```
-
-</ScratchBlocks>
-
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ブロック名と「得点」の選び方を確認しよう。</p>
-
-<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
-  <Cat :size="112" mood="blissful" color="#8d99a6" />
-</div>
-
----
-layout: section
-color: white
 class: section-slide section-random
 ---
 
-# 2. 風船の出る場所を変えよう <Planet :size="62" mood="excited" color="#43a047" />
+# 1. 風船の出る場所を変えよう <Planet :size="62" mood="excited" color="#43a047" />
 
 同じ場所ばかりではないから、ゲームがもっと楽しくなる。
 
@@ -254,7 +198,7 @@ color: white
 class: section-slide section-clone
 ---
 
-# 3. 風船を次々に出そう <span class="clone-characters"><IceCream :size="38" mood="happy" color="#ffb300" /><IceCream :size="38" mood="happy" color="#ffb300" /><IceCream :size="38" mood="happy" color="#ffb300" /></span>
+# 2. 風船を次々に出そう <span class="clone-characters"><IceCream :size="38" mood="happy" color="#ffb300" /><IceCream :size="38" mood="happy" color="#ffb300" /><IceCream :size="38" mood="happy" color="#ffb300" /></span>
 
 クローンは「同じ風船のチームメイト」。役目を分けよう。
 
@@ -283,7 +227,7 @@ margin: tight
 
 :: right ::
 
-<ScratchBlocks label="クローンを作る・動き始めるブロック" :scale="0.7">
+<ScratchBlocks label="クローンを作る・動き始めるブロック" :scale="0.5">
 
 ```text
 緑の旗が押されたとき
@@ -294,6 +238,7 @@ margin: tight
 end
 
 クローンされたとき
+x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (140) までの乱数) にする
 表示する
 (3) 秒待つ
 このクローンを削除する
@@ -302,6 +247,62 @@ end
 </ScratchBlocks>
 
 <p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>作成間隔と消すタイミングを確認しよう。</p>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
+</div>
+
+---
+layout: section
+color: white
+class: section-slide section-variable
+---
+
+# 3. 得点を作ろう <BackPack :size="62" mood="happy" color="#ff8c1a" />
+
+風船を割った数を、見えるルールにしよう。
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
+</div>
+
+---
+layout: two-cols-title
+columns: is-5
+color: white
+align: l-lt-lt
+margin: tight
+---
+
+:: title ::
+
+# 得点は「変数」で数える <BackPack :size="52" mood="happy" color="#ff8c1a" />
+
+:: left ::
+
+1. 旗で得点を0する
+2. クローンをクリックしたら得点を1増やして消す
+3. 旗から動かして確かめる
+
+**改造してみよう：** 得点の表示や、1回に増える数を変えるとどうなる？
+
+:: right ::
+
+<ScratchBlocks label="得点を始める・増やすブロック" :scale="0.82">
+
+```text
+緑の旗が押されたとき
+[得点 v] を (0) にする
+背景を [開始 v] にする
+
+このスプライトが押されたとき
+[得点 v] を (1) ずつ変える
+このクローンを削除する
+```
+
+</ScratchBlocks>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ブロック名と「得点」の選び方を確認しよう。</p>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
