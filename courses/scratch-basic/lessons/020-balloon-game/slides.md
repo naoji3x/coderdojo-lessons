@@ -176,8 +176,6 @@ margin: tight
 
 **改造してみよう：** 得点の表示や、1回に増える数を変えるとどうなる？
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ブロック名と「得点」の選び方を確認しよう。</p>
-
 :: right ::
 
 <ScratchBlocks label="得点を始める・増やすブロック" :scale="0.82">
@@ -193,6 +191,8 @@ margin: tight
 ```
 
 </ScratchBlocks>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ブロック名と「得点」の選び方を確認しよう。</p>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
@@ -231,8 +231,6 @@ margin: tight
 
 **改造してみよう：** 乱数の範囲をせまくすると、風船の出方はどう変わる？
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>座標の範囲とブロックの入れ方を確認しよう。</p>
-
 :: right ::
 
 <ScratchBlocks label="ランダムな場所へ行くブロック" :scale="0.7">
@@ -243,6 +241,8 @@ x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (1
 ```
 
 </ScratchBlocks>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>座標の範囲とブロックの入れ方を確認しよう。</p>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
@@ -281,8 +281,6 @@ margin: tight
 
 **改造してみよう：** 出る間隔と、消えるまでの時間を変えるとどうなる？
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>作成間隔と消すタイミングを確認しよう。</p>
-
 :: right ::
 
 <ScratchBlocks label="クローンを作る・動き始めるブロック" :scale="0.7">
@@ -302,6 +300,8 @@ end
 ```
 
 </ScratchBlocks>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>作成間隔と消すタイミングを確認しよう。</p>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
