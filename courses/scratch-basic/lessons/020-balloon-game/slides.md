@@ -6,16 +6,17 @@ layout: cover
 color: white
 slide_info: false
 info: |
-  Scratchで風船割りゲームを作り、変数・乱数・クローン・メッセージを体験する授業の投影スライド。
+  Scratchで風船割りゲームを作り、乱数・クローン・得点（変数）・メッセージを体験する授業の投影スライド。
 ---
 
-<!-- markdownlint-disable MD003 MD022 -->
+<!-- markdownlint-disable MD003 MD022 MD025 -->
+<!-- Slidev のページごとに H1 を置くため、このファイルだけ MD025 を無効化する。 -->
 
 # 風船割りゲームを作ろう！
 
 **第2回｜45分**
 
-変数・乱数・クローン・メッセージを組み合わせて、<br/>自分だけの「遊べる仕組み」を作ろう。
+乱数・クローン・得点（変数）・メッセージを組み合わせて、<br/>自分だけの「遊べる仕組み」を作ろう。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="excited" color="#8d99a6" />
@@ -129,7 +130,7 @@ color: white
     <p>同じ風船を増やす、コピー係。</p>
   </div>
   <div class="idea-card idea-variable">
-    <div class="idea-card-heading"><h3>3. 変数</h3><BackPack :size="58" mood="happy" color="#ff8c1a" /></div>
+    <div class="idea-card-heading"><h3>3. 得点（変数）</h3><BackPack :size="58" mood="happy" color="#ff8c1a" /></div>
     <p>得点を数える、ゲームの記録係。</p>
   </div>
   <div class="idea-card idea-message">
@@ -177,7 +178,7 @@ margin: tight
 
 :: right ::
 
-<ScratchBlocks label="ランダムな場所へ行くブロック" :scale="0.7">
+<ScratchBlocks label="風船（スプライト）を選んで作る" :scale="0.7">
 
 ```text
 緑の旗が押されたとき
@@ -187,6 +188,48 @@ x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (1
 </ScratchBlocks>
 
 <p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>座標の範囲とブロックの入れ方を確認しよう。</p>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
+</div>
+
+---
+layout: two-cols-title
+columns: is-6
+color: white
+align: l-lt-lt
+margin: tight
+---
+
+:: title ::
+
+# 参考：ステージの座標と乱数の範囲
+
+:: left ::
+
+- **x座標＝横の位置**<br/>左はマイナス、右はプラス
+- **y座標＝縦の位置**<br/>下はマイナス、上はプラス
+- 真ん中は **x: 0、y: 0**
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>風船の大きさに合う範囲か、旗で試そう。</p>
+
+:: right ::
+
+<svg viewBox="0 0 480 320" role="img" aria-label="ステージは横がマイナス240から240、縦がマイナス180から180。中心は0、0。今回の乱数は内側の範囲。" class="w-full h-64">
+  <rect x="40" y="30" width="400" height="260" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="2" />
+  <rect x="73" y="59" width="334" height="202" fill="#e9f9ec" stroke="#43a047" stroke-width="2" stroke-dasharray="8 5" />
+  <path d="M20 160 H460 M240 310 V10" fill="none" stroke="#14213d" stroke-width="2" />
+  <path d="M450 154 L460 160 L450 166 M234 20 L240 10 L246 20" fill="none" stroke="#14213d" stroke-width="2" />
+  <!-- text に直接 px を指定し、テーマの相対文字サイズや親からの継承による拡大を防ぐ。 -->
+  <g fill="#14213d" text-anchor="middle">
+    <text x="54" y="186" style="font-size: 22px">-240</text><text x="426" y="186" style="font-size: 22px">240</text>
+    <text x="274" y="48" style="font-size: 22px">180</text><text x="278" y="285" style="font-size: 22px">-180</text>
+    <text x="267" y="186" style="font-size: 22px">0, 0</text><text x="457" y="143" style="font-size: 22px">x</text><text x="220" y="22" style="font-size: 22px">y</text>
+    <text x="240" y="110" fill="#267136" style="font-size: 20px">今回の乱数（点線の内側）</text>
+  </g>
+</svg>
+
+**x: -200〜200**<br/>**y: -140〜140**
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
@@ -208,7 +251,7 @@ class: section-slide section-clone
 
 ---
 layout: two-cols-title
-columns: is-5
+columns: is-4
 color: white
 align: l-lt-lt
 margin: tight
@@ -216,18 +259,11 @@ margin: tight
 
 :: title ::
 
-# クローンで風船を増やす <span class="clone-characters"><IceCream :size="32" mood="happy" color="#ffb300" /><IceCream :size="32" mood="happy" color="#ffb300" /><IceCream :size="32" mood="happy" color="#ffb300" /></span>
+# クローンで風船を増やす
 
 :: left ::
 
-- 元の風船：新しい風船を出す係
-- クローン：現れてクリックされ、時間がたつと消える係
-
-**改造してみよう：** 出る間隔と、消えるまでの時間を変えるとどうなる？
-
-:: right ::
-
-<ScratchBlocks label="クローンを作る・動き始めるブロック" :scale="0.5">
+<ScratchBlocks label="風船：元の風船のコード" :scale="0.85">
 
 ```text
 緑の旗が押されたとき
@@ -236,7 +272,17 @@ margin: tight
   [自分自身 v] のクローンを作る
   (1) 秒待つ
 end
+```
 
+</ScratchBlocks>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>旗で風船が出て、3秒後に消えるか試そう。</p>
+
+:: right ::
+
+<ScratchBlocks label="風船：クローンされた側のコード" :scale="0.85">
+
+```text
 クローンされたとき
 x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (140) までの乱数) にする
 表示する
@@ -246,7 +292,42 @@ x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (1
 
 </ScratchBlocks>
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>作成間隔と消すタイミングを確認しよう。</p>
+旗の下の乱数を、<br/>クローンの開始時へ移そう。
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="blissful" color="#8d99a6" />
+</div>
+
+---
+layout: two-cols-title
+columns: is-6
+color: white
+align: l-lt-lt
+---
+
+:: title ::
+
+# 元の風船とクローンの仕事を分けよう
+
+:: left ::
+
+## 作る側：元の風船
+
+1. **緑の旗**で動き始める
+2. 自分は**隠れる**
+3. **1秒ごと**にクローンを作る
+
+**改造してみよう：** 出る間隔や消えるまでの時間を変えると？
+
+:: right ::
+
+## 作られた側：クローン
+
+1. **クローンされたとき**に始まる
+2. **乱数の場所**へ行き、表示する
+3. **3秒後**に自分を消す
+
+両方とも、風船に作る。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
@@ -268,7 +349,7 @@ class: section-slide section-variable
 
 ---
 layout: two-cols-title
-columns: is-5
+columns: is-6
 color: white
 align: l-lt-lt
 margin: tight
@@ -280,21 +361,29 @@ margin: tight
 
 :: left ::
 
-1. 旗で得点を0する
-2. クローンをクリックしたら得点を1増やして消す
-3. 旗から動かして確かめる
+## ステージ：得点を0にする
 
-**改造してみよう：** 得点の表示や、1回に増える数を変えるとどうなる？
-
-:: right ::
-
-<ScratchBlocks label="得点を始める・増やすブロック" :scale="0.82">
+<ScratchBlocks label="ステージを選んで作る" :scale="0.82">
 
 ```text
 緑の旗が押されたとき
 [得点 v] を (0) にする
 背景を [開始 v] にする
+```
 
+</ScratchBlocks>
+
+**改造してみよう：** 増える数を変えると？
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>得点は「すべてのスプライト用」。旗で0に戻るか試そう。</p>
+
+:: right ::
+
+## 風船：クリックで1点
+
+<ScratchBlocks label="風船（スプライト）を選んで作る" :scale="0.82">
+
+```text
 このスプライトが押されたとき
 [得点 v] を (1) ずつ変える
 このクローンを削除する
@@ -302,7 +391,7 @@ margin: tight
 
 </ScratchBlocks>
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ブロック名と「得点」の選び方を確認しよう。</p>
+クローンを押して、<br/>得点が増えて消えるか確かめよう。
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
@@ -336,23 +425,28 @@ margin: tight
 
 :: left ::
 
-<ScratchBlocks label="10点で「クリア」を送るブロック" :scale="0.64">
+## 風船（スプライト）：送る
+
+<ScratchBlocks label="得点を増やした後、消す前に判定" :scale="0.75">
 
 ```text
+このスプライトが押されたとき
+[得点 v] を (1) ずつ変える
 もし &lt;(得点) = (10)&gt; なら
   [クリア v] を送る
 end
+このクローンを削除する
 ```
 
 </ScratchBlocks>
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>「クリア」メッセージと背景名を作成・選択してから動かそう。</p>
-
-**改造してみよう：** クリアに必要な得点や、クリア画面の表示を変えるとどうなる？
+**改造してみよう：** 何点でクリアにする？
 
 :: right ::
 
-<ScratchBlocks label="メッセージを受けて背景を変えるブロック" :scale="0.64">
+## ステージ：受け取る
+
+<ScratchBlocks label="ステージを選んで作る" :scale="0.82">
 
 ```text
 [クリア v] を受け取ったとき
@@ -361,6 +455,8 @@ end
 ```
 
 </ScratchBlocks>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>合図と背景の「クリア」を選び、10点まで遊ぼう。旗で開始に戻る？</p>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
@@ -460,7 +556,7 @@ class: section-slide section-reflection
 
 作品を端末に`.sb3`形式で保存して、となりの人と1回ずつ遊び合おう。
 
-得点・乱数・クローン・メッセージは、ゲームをどう変えた？
+乱数・クローン・得点・メッセージは、ゲームをどう変えた？
 
 次回は、図形と音を組み合わせたプログラミングアートを作ります。
 
