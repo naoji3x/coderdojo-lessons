@@ -1,4 +1,11 @@
 ---
+specdojo:
+  id: prj-0001:lsd-balloon-game
+  type: project
+  status: draft
+  rulebook: edu-scratch:lsd-slidev-rulebook
+  based_on:
+    - prj-0001:lpl-balloon-game
 theme: neversink
 colorSchema: light
 title: 風船割りゲームを作ろう！

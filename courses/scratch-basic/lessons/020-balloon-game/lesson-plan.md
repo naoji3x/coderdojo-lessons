@@ -1,3 +1,13 @@
+---
+specdojo:
+  id: prj-0001:lpl-balloon-game
+  type: project
+  status: draft
+  rulebook: edu-scratch:lpl-rulebook
+  based_on:
+    - prj-0001:cpl-scratch-basic
+---
+
 # 第2回：風船割りゲームを作ろう！
 
 ## 1. 授業の概要
