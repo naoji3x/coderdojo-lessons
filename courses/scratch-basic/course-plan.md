@@ -1,6 +1,6 @@
 ---
 specdojo:
-  id: prj-0001:cpl-scratch-basic
+  id: cpl-scratch-basic
   type: project
   status: draft
   rulebook: none
