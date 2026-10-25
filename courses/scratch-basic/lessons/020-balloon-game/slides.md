@@ -495,19 +495,22 @@ layout: two-cols-title
 columns: is-6
 color: white
 align: l-lt-lt
+margin: tight
 ---
 
 :: title ::
 
 # 発展ミッション
 
-:: left ::
-
 標準完成までできた人は、好きな1つを選んで改造しよう。
+
+:: left ::
 
 <ul class="mission-list">
   <li>クリアに必要な得点を変える</li>
   <li>風船が出る間隔を変える</li>
+  <li>クリア画面を工夫する</li>
+  <li>自分のゲームのルールを説明する</li>
 </ul>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
@@ -517,8 +520,9 @@ align: l-lt-lt
 :: right ::
 
 <ul class="mission-list">
-  <li>クリア画面を工夫する</li>
-  <li>自分のゲームのルールを説明する</li>
+  <li>風船の色をランダムに変える</li>
+  <li>風船をタップしたら音が鳴る</li>
+  <li>クリアしたら音楽が流れる</li>
 </ul>
 
 ---
