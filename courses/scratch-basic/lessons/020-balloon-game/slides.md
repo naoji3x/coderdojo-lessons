@@ -170,13 +170,13 @@ margin: tight
 
 :: left ::
 
-1. 旗を押したら、得点を0にする
-2. 風船をクリックしたら、1増やす
-3. すぐ旗から動かして確かめる
+1. 旗で得点を0にし、開始の背景へ戻す
+2. クローンをクリックしたら、得点を1増やして消す
+3. 旗から動かして確かめる
 
 **改造してみよう：** 得点の表示や、1回に増える数を変えるとどうなる？
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ブロック名と「得点」変数の選び方は、授業用端末で確認しよう。</p>
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ブロック名と「得点」の選び方を確認しよう。</p>
 
 :: right ::
 
@@ -227,12 +227,11 @@ margin: tight
 :: left ::
 
 - 乱数は、決めた範囲から数字をえらぶ仕組み
-- x座標とy座標の両方を変える
-- 数字を変えたら、もう一度遊んで比べよう
+- x座標とy座標を変え、もう一度遊んで比べよう
 
 **改造してみよう：** 乱数の範囲をせまくすると、風船の出方はどう変わる？
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>座標の範囲とブロックの入れ方は、完成見本で安全な範囲を確認しよう。</p>
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>座標の範囲とブロックの入れ方を確認しよう。</p>
 
 :: right ::
 
@@ -278,12 +277,11 @@ margin: tight
 :: left ::
 
 - 元の風船：新しい風船を出す係
-- クローン：画面に現れてクリックされる係
-- 割れた風船：仕事が終わったら消える係
+- クローン：現れてクリックされ、時間がたつと消える係
 
 **改造してみよう：** 出る間隔と、消えるまでの時間を変えるとどうなる？
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>クローンの作成間隔と、消すタイミングは完成見本で確認しよう。</p>
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>作成間隔と消すタイミングを確認しよう。</p>
 
 :: right ::
 
@@ -347,6 +345,10 @@ end
 
 </ScratchBlocks>
 
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>「クリア」メッセージと背景名を作成・選択してから動かそう。</p>
+
+**改造してみよう：** クリアに必要な得点や、クリア画面の表示を変えるとどうなる？
+
 :: right ::
 
 <ScratchBlocks label="メッセージを受けて背景を変えるブロック" :scale="0.64">
@@ -358,10 +360,6 @@ end
 ```
 
 </ScratchBlocks>
-
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>「クリア」メッセージと背景名を、実際に作成・選択してから動かそう。</p>
-
-**改造してみよう：** クリアに必要な得点や、クリア画面の表示を変えるとどうなる？
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
