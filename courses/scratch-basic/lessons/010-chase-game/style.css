@@ -178,3 +178,204 @@ p.device-check {
 .completion-grid + .speech-bubble {
   margin-top: 2.75rem;
 }
+
+/*
+ * Scratch 画面構成レイアウト図（第1回 6ページ目）
+ * Scratchの実際の画面配置（左：パレット、中央：コード、右上：ステージと旗、右下：スプライト）を再現する
+ */
+.scratch-screen-layout {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: 260px 1fr 270px;
+  grid-template-rows: auto auto;
+  margin-right: 95px; /* 右下の案内役（teacher-cat）との重なりを防ぐ */
+}
+
+.scratch-pane {
+  background: #fff;
+  border-radius: 0.8rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  padding: 0.65rem 0.85rem;
+}
+
+.scratch-palette {
+  background: #fffaf2;
+  border: 3px solid #ff8c1a;
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+.scratch-workspace {
+  background: #fffdf2;
+  border: 3px solid #ffc107;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.scratch-stage {
+  background: #f0fdf4;
+  border: 3px solid #43a047;
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.scratch-sprites {
+  background: #fee2e2;
+  border: 3px solid #ef4444;
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.scratch-pane h3 {
+  font-size: 1.28rem;
+  line-height: 1.25;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.scratch-sub {
+  color: #555;
+  display: block;
+  font-size: 1rem;
+  font-weight: normal;
+  margin-top: 0.15rem;
+  white-space: nowrap;
+}
+
+.scratch-pane p {
+  font-size: 1.28rem;
+  line-height: 1.35;
+  margin: 0.35rem 0 0;
+}
+
+.scratch-palette-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0.4rem 0;
+}
+
+.scratch-chip {
+  border-radius: 0.35rem;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 0.15rem 0.45rem;
+}
+
+.scratch-chip.chip-motion {
+  background: #4c97ff;
+}
+
+.scratch-chip.chip-looks {
+  background: #9966ff;
+}
+
+.scratch-chip.chip-events {
+  background: #ffd600;
+  color: #333;
+}
+
+.scratch-chip.chip-control {
+  background: #ffab19;
+}
+
+.scratch-workspace-preview {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 0.5rem;
+  margin: 0.35rem 0;
+  padding: 0.4rem 0.55rem;
+}
+
+.mini-block {
+  border-radius: 0.3rem;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+  padding: 0.15rem 0.45rem;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.mini-block:last-child {
+  margin-bottom: 0;
+}
+
+.mb-event {
+  background: #ffd600;
+  color: #333;
+}
+
+.mb-loop {
+  background: #ffab19;
+}
+
+.mb-motion {
+  background: #4c97ff;
+}
+
+.mb-indent {
+  margin-left: 0.85rem;
+}
+
+.stage-title-row {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.stage-buttons {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.stage-flag-btn {
+  background: #e8f5e9;
+  border: 1px solid #4caf50;
+  border-radius: 0.3rem;
+  color: #2e7d32;
+  font-size: 1.05rem;
+  line-height: 1;
+  padding: 0.15rem 0.35rem;
+}
+
+.stage-stop-btn {
+  background: #ffebee;
+  border: 1px solid #ef5350;
+  border-radius: 0.3rem;
+  color: #c62828;
+  font-size: 1.05rem;
+  line-height: 1;
+  padding: 0.15rem 0.35rem;
+}
+
+.scratch-stage-preview {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #bbf7d0;
+  border-radius: 0.4rem;
+  display: flex;
+  height: 38px;
+  justify-content: center;
+  margin: 0.25rem 0 0.1rem;
+}
+
+.scratch-sprite-card {
+  align-items: center;
+  background: #fff;
+  border: 2px solid #3b82f6;
+  border-radius: 0.4rem;
+  display: flex;
+  gap: 0.45rem;
+  margin: 0.25rem 0 0.1rem;
+  padding: 0.2rem 0.5rem;
+}
+
+.scratch-sprite-card .sprite-name {
+  font-size: 1.15rem;
+  font-weight: 600;
+}

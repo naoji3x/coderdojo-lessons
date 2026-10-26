@@ -157,21 +157,58 @@ color: white
 
 :: content ::
 
-<div class="idea-grid">
-  <div class="idea-card idea-motion">
-    <div class="idea-card-heading"><h3>① ブロックパレット（左）</h3></div>
+<div class="scratch-screen-layout">
+  <div class="scratch-pane scratch-palette">
+    <div class="scratch-pane-heading">
+      <h3>① ブロックパレット</h3>
+    </div>
+    <div class="scratch-palette-chips">
+      <span class="scratch-chip chip-motion">動き</span>
+      <span class="scratch-chip chip-looks">見た目</span>
+      <span class="scratch-chip chip-events">イベント</span>
+      <span class="scratch-chip chip-control">制御</span>
+    </div>
     <p>色分けされた命令ブロックが並んでいる場所。</p>
   </div>
-  <div class="idea-card idea-event">
-    <div class="idea-card-heading"><h3>② コードエリア（真ん中）</h3></div>
+
+  <div class="scratch-pane scratch-workspace">
+    <div class="scratch-pane-heading">
+      <h3>② コードエリア</h3>
+    </div>
+    <div class="scratch-workspace-preview">
+      <div class="mini-block mb-event">⚑ が押されたとき</div>
+      <div class="mini-block mb-loop">ずっと</div>
+      <div class="mini-block mb-motion mb-indent">10 歩動かす</div>
+    </div>
     <p>ブロックをドラッグして、パズルのように組み立てる場所。</p>
   </div>
-  <div class="idea-card idea-loop">
-    <div class="idea-card-heading"><h3>③ ステージと旗（右上）</h3></div>
+
+  <div class="scratch-pane scratch-stage">
+    <div class="scratch-pane-heading">
+      <div class="stage-title-row">
+        <h3>③ ステージと旗</h3>
+        <div class="stage-buttons">
+          <span class="stage-flag-btn" title="緑の旗">⚑</span>
+          <span class="stage-stop-btn" title="赤い停止ボタン">●</span>
+        </div>
+      </div>
+      <div class="scratch-sub">（緑の旗・赤い停止ボタン）</div>
+    </div>
+    <div class="scratch-stage-preview">
+      <Cat :size="32" mood="excited" color="#ffab19" />
+    </div>
     <p>猫が動く舞台。<strong>緑の旗</strong>でスタート、<strong>赤</strong>でストップ！</p>
   </div>
-  <div class="idea-card idea-condition">
-    <div class="idea-card-heading"><h3>④ スプライト一覧（右下）</h3></div>
+
+  <div class="scratch-pane scratch-sprites">
+    <div class="scratch-pane-heading">
+      <h3>④ スプライト一覧</h3>
+      <div class="scratch-sub">（初期配置の猫）</div>
+    </div>
+    <div class="scratch-sprite-card">
+      <Cat :size="26" mood="happy" color="#ffab19" />
+      <span class="sprite-name">Cat（猫）</span>
+    </div>
     <p>登場キャラを選ぶ場所。最初は<strong>猫</strong>が選ばれているよ。</p>
   </div>
 </div>
