@@ -147,6 +147,40 @@ color: white
 </div>
 
 ---
+layout: top-title
+color: white
+---
+
+:: title ::
+
+# Scratchの画面の4つの場所を覚えよう
+
+:: content ::
+
+<div class="idea-grid">
+  <div class="idea-card idea-motion">
+    <div class="idea-card-heading"><h3>① ブロックパレット（左）</h3></div>
+    <p>色分けされた命令ブロックが並んでいる場所。</p>
+  </div>
+  <div class="idea-card idea-event">
+    <div class="idea-card-heading"><h3>② コードエリア（真ん中）</h3></div>
+    <p>ブロックをドラッグして、パズルのように組み立てる場所。</p>
+  </div>
+  <div class="idea-card idea-loop">
+    <div class="idea-card-heading"><h3>③ ステージと旗（右上）</h3></div>
+    <p>猫が動く舞台。<strong>緑の旗</strong>でスタート、<strong>赤</strong>でストップ！</p>
+  </div>
+  <div class="idea-card idea-condition">
+    <div class="idea-card-heading"><h3>④ スプライト一覧（右下）</h3></div>
+    <p>登場キャラを選ぶ場所。最初は<strong>猫</strong>が選ばれているよ。</p>
+  </div>
+</div>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="excited" color="#8d99a6" />
+</div>
+
+---
 layout: section
 color: white
 class: section-slide section-cat
@@ -515,7 +549,7 @@ color: white
 2. 「**コンピューターに保存する**」を選ぶ
 3. ファイル（`.sb3`）が保存できたか確認しよう
 
-Stretch3はブラウザを閉じると作品が消えてしまうため、必ず保存しよう。<br/>
+Scratchはブラウザを閉じると作品が消えてしまうため、必ず保存しよう。<br/>
 保存できたら、隣の人と画面を見せ合って1回遊んでみよう！
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
