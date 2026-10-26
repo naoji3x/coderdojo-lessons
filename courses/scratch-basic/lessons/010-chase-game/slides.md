@@ -202,14 +202,22 @@ color: white
 
   <div class="scratch-pane scratch-sprites">
     <div class="scratch-pane-heading">
-      <h3>④ スプライト一覧</h3>
-      <div class="scratch-sub">（初期配置の猫）</div>
+      <h3>④ スプライト一覧と背景（ステージ）</h3>
     </div>
-    <div class="scratch-sprite-card">
-      <Cat :size="26" mood="happy" color="#ffab19" />
-      <span class="sprite-name">Cat（猫）</span>
+    <div class="scratch-bottom-row">
+      <div class="scratch-sprite-card">
+        <Cat :size="24" mood="happy" color="#ffab19" />
+        <span class="sprite-name">Cat（猫）</span>
+      </div>
+      <div class="scratch-stage-select-card">
+        <span class="stage-select-icon">🖼️</span>
+        <div class="stage-select-info">
+          <span class="stage-select-name">ステージ</span>
+          <span class="stage-select-sub">背景を選ぶ場所</span>
+        </div>
+      </div>
     </div>
-    <p>登場キャラを選ぶ場所。最初は<strong>猫</strong>が選ばれているよ。</p>
+    <p>登場キャラや背景を選ぶ場所。最初は<strong>猫</strong>が選ばれているよ。</p>
   </div>
 </div>
 
