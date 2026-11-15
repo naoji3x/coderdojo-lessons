@@ -166,6 +166,38 @@ class: section-slide section-random
 
 ---
 layout: two-cols-title
+columns: is-6
+color: white
+align: l-lt-lt
+margin: tight
+---
+
+:: title ::
+
+# 準備：風船のスプライトを用意しよう
+
+:: left ::
+
+1. **新しいプロジェクト**を開く
+2. 最初からいる**猫を削除**する
+3. 「スプライトを選ぶ」から<br/>**Balloon1**を追加する
+
+:: right ::
+
+<StickyNote color="green-light" width="100%" title="ここだけ確認">
+
+スプライトの一覧に<br/>**Balloon1**だけが残っている？
+
+</StickyNote>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>Balloon1を選んでから、コードを作り始めよう。</p>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="happy" color="#8d99a6" />
+</div>
+
+---
+layout: two-cols-title
 columns: is-5
 color: white
 align: l-lt-lt
@@ -185,7 +217,7 @@ margin: tight
 
 :: right ::
 
-<ScratchBlocks label="風船（スプライト）を選んで作る" :scale="0.7">
+<ScratchBlocks label="Balloon1（風船）を選んで作る" :scale="0.7">
 
 ```text
 緑の旗が押されたとき
@@ -283,7 +315,7 @@ end
 
 </ScratchBlocks>
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>旗で風船が出て、3秒後に消えるか試そう。</p>
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>旗で風船が出て、5秒後に消えるか試そう。</p>
 
 :: right ::
 
@@ -293,7 +325,7 @@ end
 クローンされたとき
 x座標を ((-200) から (200) までの乱数) 、y座標を ((-140) から (140) までの乱数) にする
 表示する
-(3) 秒待つ
+(5) 秒待つ
 このクローンを削除する
 ```
 
@@ -328,11 +360,11 @@ align: l-lt-lt
 
 :: right ::
 
-## 作られた側：クローン
+## 作られる側：クローン
 
 1. **クローンされたとき**に始まる
 2. **乱数の場所**へ行き、表示する
-3. **3秒後**に自分を消す
+3. **5秒後**に自分を消す
 
 両方とも、風船に作る。
 
@@ -352,6 +384,39 @@ class: section-slide section-variable
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
+</div>
+
+---
+layout: two-cols-title
+columns: is-6
+color: white
+align: l-lt-lt
+margin: tight
+---
+
+:: title ::
+
+# 準備：得点と「開始」の背景を用意しよう
+
+:: left ::
+
+## 変数「得点」を作る
+
+1. 「変数」の **「変数を作る」** を押す
+2. 名前を **「得点」** にする
+3. **「すべてのスプライト用」** を選んでOK
+
+:: right ::
+
+## 背景「開始」を作る
+
+1. 「背景を選ぶ」から **好きな背景** を1つ選ぶ
+2. 「背景」タブで、名前を **「開始」** に変える
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ステージに「得点」が表示されている？　背景の名前は「開始」？</p>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="happy" color="#8d99a6" />
 </div>
 
 ---
@@ -416,6 +481,32 @@ class: section-slide section-message
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="blissful" color="#8d99a6" />
+</div>
+
+---
+layout: top-title
+color: white
+---
+
+:: title ::
+
+# 準備：「クリア」の背景を用意しよう
+
+:: content ::
+
+<ul class="check-list">
+  <li>「背景を選ぶ」から、もう1つ好きな背景を選ぶ</li>
+  <li>「背景」タブで、名前を「クリア」に変える</li>
+</ul>
+
+<SpeechBubble position="t" color="teal" shape="round" maxWidth="720px">
+
+背景は好きなものでOK。変えるのは名前だけ！
+
+</SpeechBubble>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="happy" color="#8d99a6" />
 </div>
 
 ---
@@ -528,7 +619,7 @@ margin: tight
 
 <ul class="mission-list">
   <li>風船の色をランダムに変える</li>
-  <li>風船をタップしたら音が鳴る</li>
+  <li>風船をクリックしたら音が鳴る</li>
   <li>クリアしたら音楽が流れる</li>
 </ul>
 
