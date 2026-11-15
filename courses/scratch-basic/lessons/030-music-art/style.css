@@ -78,15 +78,15 @@
   padding-left: 2.3rem;
 }
 
-.section-slide .slidev-layout.section h1,
-.slidev-layout.section.section-slide h1 {
+.section-slide .slidev-layout.section h2,
+.slidev-layout.section.section-slide h2 {
   border-bottom: 0.22rem solid var(--section-accent);
   padding-bottom: 0.55rem;
 }
 
 /* 章の扉で、見出しの下線と説明文の間をあける */
-.section-slide .slidev-layout.section h1 + p,
-.slidev-layout.section.section-slide h1 + p {
+.section-slide .slidev-layout.section h2 + p,
+.slidev-layout.section.section-slide h2 + p {
   margin-top: 1.4rem;
 }
 
@@ -167,4 +167,39 @@ p.device-check {
 
 .completion-grid + .speech-bubble {
   margin-top: 2.75rem;
+}
+
+/* 規則性を比べる表を投影で読める大きさにし、案内役との余白を残す。 */
+.polygon-compare table {
+  font-size: 1.65rem;
+  margin: 1rem 0;
+  width: calc(100% - 6rem);
+}
+
+.polygon-compare th,
+.polygon-compare td {
+  padding: 0.45rem 0.7rem;
+}
+
+.polygon-compare p {
+  margin-right: 6rem;
+}
+
+/* 表紙をH1、各ページをH2にし、ページ題名の大きさを保つ。 */
+.slidev-layout.two-cols-header .title h2 {
+  font-size: 1.7em;
+}
+
+.slidev-layout.toptitle.title.title h2 {
+  font-size: 1.8em;
+  font-weight: 500;
+}
+
+.slidev-layout.section.section-slide h2 {
+  font-size: 2.8em;
+  padding-bottom: 0.55rem;
+}
+
+.mission-list + p {
+  margin-right: 6rem;
 }
