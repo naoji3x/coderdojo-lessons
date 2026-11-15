@@ -51,10 +51,13 @@ fi
 
 sudo npm install -g lefthook@latest
 
-# Slidev の export（PDF・PNG）が使う Chromium の実行に必要なシステムのライブラリを入れる。
-# Chromium 本体は npm ci で playwright-chromium が入れる。版をそろえるため、プロジェクトの playwright を使う。
+# Slidev の export（PDF・PNG）が使う Chromium を入れる。版をそろえるため、プロジェクトの playwright を使う。
+# Chromium 本体は ~/.cache/ms-playwright（コンテナ内）に置かれ、node_modules と違って
+# 共有のワークスペースには残らない。npm ci の install スクリプトだけに任せず、明示して入れる
+# （入っていれば何もしない）。システムのライブラリは root で、本体は node で入れる。
 npm ci --prefix "${SCRIPT_DIR}/.."
 sudo "${SCRIPT_DIR}/../node_modules/.bin/playwright" install-deps chromium
+"${SCRIPT_DIR}/../node_modules/.bin/playwright" install chromium
 
 cargo install vtracer
 
