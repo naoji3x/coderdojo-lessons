@@ -396,11 +396,9 @@ margin: tight
 
 :: title ::
 
-# 準備：得点と「開始」の背景を用意しよう
+# 準備：変数「得点」を作ろう
 
 :: left ::
-
-## 変数「得点」を作る
 
 1. 「変数」の **「変数を作る」** を押す
 2. 名前を **「得点」** にする
@@ -408,12 +406,13 @@ margin: tight
 
 :: right ::
 
-## 背景「開始」を作る
+<StickyNote color="green-light" width="100%" title="ここだけ確認">
 
-1. 「背景を選ぶ」から **好きな背景** を1つ選ぶ
-2. 「背景」タブで、名前を **「開始」** に変える
+ステージに<br/><strong>「得点」</strong>が表示されている？
 
-<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>ステージに「得点」が表示されている？　背景の名前は「開始」？</p>
+</StickyNote>
+
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>「すべてのスプライト用」で作れているか確かめよう。</p>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="happy" color="#8d99a6" />
@@ -440,7 +439,6 @@ margin: tight
 ```text
 緑の旗が押されたとき
 [得点 v] を (0) にする
-背景を [開始 v] にする
 ```
 
 </ScratchBlocks>
@@ -484,26 +482,41 @@ class: section-slide section-message
 </div>
 
 ---
-layout: top-title
+layout: two-cols-title
+columns: is-6
 color: white
+align: l-lt-lt
+margin: tight
 ---
 
 :: title ::
 
-# 準備：「クリア」の背景を用意しよう
+# 準備：背景「開始」「クリア」を追加しよう
 
-:: content ::
+:: left ::
 
-<ul class="check-list">
-  <li>「背景を選ぶ」から、もう1つ好きな背景を選ぶ</li>
-  <li>「背景」タブで、名前を「クリア」に変える</li>
-</ul>
+1. **ステージ**を選ぶ
+2. 「背景を選ぶ」から**好きな背景**を選ぶ
+3. 「背景」タブで名前を **「開始」** にする
+4. もう1つ選び、名前を **「クリア」** にする
 
-<SpeechBubble position="t" color="teal" shape="round" maxWidth="720px">
+<p class="device-check">⚑ <strong>Scratch 3で実機で確かめる：</strong>背景は2つある？　旗で「開始」になる？</p>
 
-背景は好きなものでOK。変えるのは名前だけ！
+:: right ::
 
-</SpeechBubble>
+## ステージ：旗で「開始」にする
+
+<ScratchBlocks label="ステージを選んで足す" :scale="0.82">
+
+```text
+緑の旗が押されたとき
+[得点 v] を (0) にする
+背景を [開始 v] にする
+```
+
+</ScratchBlocks>
+
+得点を0にするブロックの下に足そう。<br/>背景は好きなものでOK。変えるのは名前だけ！
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="happy" color="#8d99a6" />
@@ -549,7 +562,7 @@ end
 ```text
 [クリア v] を受け取ったとき
 背景を [クリア v] にする
-すべてを止める
+[すべてを止める v]
 ```
 
 </ScratchBlocks>
@@ -586,6 +599,33 @@ color: white
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="lovestruck" color="#8d99a6" />
+</div>
+
+---
+layout: top-title
+color: white
+---
+
+:: title ::
+
+# 時間があれば：「クリア」の文字を描こう
+
+:: content ::
+
+<ul class="check-list">
+  <li>ステージを選び、「背景」タブで背景「クリア」を開く</li>
+  <li>文字を書くツール（テキストツール）で「クリア！」と書く</li>
+  <li>10点まで遊んで、クリアの画面に文字が出るか確かめよう</li>
+</ul>
+
+<SpeechBubble position="t" color="teal" shape="round" maxWidth="720px">
+
+標準完成のあとに、余裕があれば。使うツールは、画面で確かめながら探そう。
+
+</SpeechBubble>
+
+<div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
+  <Cat :size="112" mood="happy" color="#8d99a6" />
 </div>
 
 ---
