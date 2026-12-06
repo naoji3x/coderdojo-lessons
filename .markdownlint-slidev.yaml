@@ -1,0 +1,2 @@
+# Slidev のスライド（courses/**/slides.md）にだけ当てる設定。ページごとに H1 を置くため MD025 を止める。
+MD025: false

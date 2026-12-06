@@ -2,3 +2,10 @@
 # 基本の設定は .markdownlintrc から読み込む。Slidev のスライドに当てる設定は、overrides に足す。
 config:
   extends: .markdownlintrc
+# Slidev のスライドは各ページの題名を H1 にするため、slides.md だけ MD025 を止める。
+overrides:
+  - filter:
+      - "courses/**/slides.md"
+    combine: merge
+    config:
+      extends: .markdownlint-slidev.yaml
