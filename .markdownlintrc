@@ -1,4 +1,6 @@
 # yaml-language-server: $schema=./.vscode/schemas/markdownlint-config-schema.json
+# 基本の markdownlint の規則。VS Code の拡張（markdownlint-cli2）は .markdownlint-cli2.yaml から読み込む。
+# .markdownlint.yaml にしないのは、markdownlint-cli2 が .markdownlint.yaml を見つけると overrides を当てないため。
 MD013: false # 行の長さ
 MD033: false # インライン HTML を許可
 MD036: false # 強調表示行の許可
