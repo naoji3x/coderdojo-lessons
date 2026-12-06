@@ -1,0 +1,4 @@
+# VS Code の markdownlint の拡張（markdownlint-cli2）の設定。
+# 基本の設定は .markdownlintrc から読み込む。Slidev のスライドに当てる設定は、overrides に足す。
+config:
+  extends: .markdownlintrc
