@@ -58,14 +58,18 @@ info: |
 `---` だけの行でページを区切る。
 
 ```markdown
-## 今日のめあて
+# 今日のめあて
 
 風船をクリックして得点を集めるゲームを作ろう。
 
 ---
 
-## 完成見本を見てみよう
+# 完成見本を見てみよう
 ```
+
+- 各ページの題名は H1 にする。Slidev の標準の書き方で、1つのファイルに H1 が複数並ぶ。
+- そのため `.markdownlint-cli2.yaml` の `overrides` で、`courses/**/slides.md` にだけ `.markdownlint-slidev.yaml`（`MD025: false`）を当て、H1 は1つという規則（MD025）を止める。`lesson-plan.md` など、ほかの Markdown では MD025 が効く。
+- ページの中の小見出しは H2 にする。H1 から H3 へ飛ぶと MD001 の警告が出る。
 
 ### 3.3. 順番に表示する
 

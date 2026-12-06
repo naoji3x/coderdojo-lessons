@@ -16,7 +16,7 @@ info: |
   Scratchで風船割りゲームを作り、乱数・クローン・得点（変数）・メッセージを体験する授業の投影スライド。
 ---
 
-<!-- markdownlint-disable MD003 MD022 MD025 -->
+<!-- markdownlint-disable MD003 MD022 -->
 <!-- Slidev のページごとに H1 を置くため、このファイルだけ MD025 を無効化する。 -->
 
 # 風船割りゲームを作ろう！

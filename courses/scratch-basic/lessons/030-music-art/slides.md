@@ -39,7 +39,7 @@ color: white
 
 :: title ::
 
-## 今日のめあて
+# 今日のめあて
 
 :: left ::
 
@@ -67,7 +67,7 @@ color: white
 class: section-slide section-observe
 ---
 
-## 完成見本でアートのしかけを見つけよう
+# 完成見本でアートのしかけを見つけよう
 
 <div class="text-xl mt-6">「線と音はどう重なっている？」「どんな図形が重なっている？」を言葉にしてみよう。</div>
 
@@ -84,11 +84,11 @@ align: l-lt-lt
 
 :: title ::
 
-## アートを見つけるヒント
+# アートを見つけるヒント
 
 :: left ::
 
-### 線と音の重なり
+## 線と音の重なり
 
 <StickyNote color="orange-light" width="100%" title="観察 1">
 
@@ -100,7 +100,7 @@ align: l-lt-lt
 
 :: right ::
 
-### 模様の重なり
+## 模様の重なり
 
 <StickyNote color="green-light" width="100%" title="観察 2">
 
@@ -121,7 +121,7 @@ color: white
 
 :: title ::
 
-## 今日使う4つの考え方
+# 今日使う4つの考え方
 
 :: content ::
 
@@ -154,7 +154,7 @@ color: white
 class: section-slide section-pen
 ---
 
-## 1. ペンで正方形を描こう
+# 1. ペンで正方形を描こう
 
 画面左下の「拡張機能」からペンを追加して、線で正方形を描いてみよう。
 
@@ -172,7 +172,7 @@ margin: tight
 
 :: title ::
 
-## ペン拡張を追加して1辺を描こう
+# ペン拡張を追加して1辺を描こう
 
 :: left ::
 
@@ -212,7 +212,7 @@ margin: tight
 
 :: title ::
 
-## 「4回繰り返す」で正方形を作ろう
+# 「4回繰り返す」で正方形を作ろう
 
 :: left ::
 
@@ -254,7 +254,7 @@ class: polygon-compare
 
 :: title ::
 
-## 変えて試す：三角形・六角形を作ろう
+# 変えて試す：三角形・六角形を作ろう
 
 :: content ::
 
@@ -280,7 +280,7 @@ class: polygon-compare
 
 :: title ::
 
-## 描いた結果を比べよう
+# 描いた結果を比べよう
 
 :: content ::
 
@@ -304,7 +304,7 @@ color: white
 class: section-slide section-music
 ---
 
-## 2. 線を描く動きに音を合わせよう
+# 2. 線を描く動きに音を合わせよう
 
 音楽拡張を追加して、辺を描くたびに音が鳴るようにしよう。
 
@@ -322,7 +322,7 @@ margin: tight
 
 :: title ::
 
-## 音符ブロックで描画と音を同期させよう
+# 音符ブロックで描画と音を同期させよう
 
 :: left ::
 
@@ -368,7 +368,7 @@ margin: tight
 
 :: title ::
 
-## 楽器や音色を変えてみよう
+# 楽器や音色を変えてみよう
 
 :: left ::
 
@@ -411,7 +411,7 @@ color: white
 class: section-slide section-pattern
 ---
 
-## 3. 回転させて幾何学模様を作ろう
+# 3. 回転させて幾何学模様を作ろう
 
 正方形全体を少しずつ回して、万華鏡のようなアート模様に発展させよう。
 
@@ -429,7 +429,7 @@ margin: tight
 
 :: title ::
 
-## 2重ループで回転させて模様にしよう
+# 2重ループで回転させて模様にしよう
 
 :: left ::
 
@@ -472,7 +472,7 @@ margin: tight
 
 :: title ::
 
-## 旗を押したらリセットして最初から描く
+# 旗を押したらリセットして最初から描く
 
 :: left ::
 
@@ -513,7 +513,7 @@ color: white
 
 :: title ::
 
-## ここまでできたら標準完成！
+# ここまでできたら標準完成！
 
 :: content ::
 
@@ -541,7 +541,7 @@ color: white
 
 :: title ::
 
-## 発展15分：ミッションに挑戦！
+# 発展15分：ミッションに挑戦！
 
 :: content ::
 
@@ -568,7 +568,7 @@ margin: tight
 
 :: title ::
 
-## ミッション1：変数「角数」で形を変える
+# ミッション1：変数「角数」で形を変える
 
 :: left ::
 
@@ -610,7 +610,7 @@ margin: tight
 
 :: title ::
 
-## ミッション2：星形を描こう
+# ミッション2：星形を描こう
 
 :: left ::
 
@@ -650,7 +650,7 @@ margin: tight
 
 :: title ::
 
-## ミッション3：虹色の模様にしよう
+# ミッション3：虹色の模様にしよう
 
 :: left ::
 
@@ -691,7 +691,7 @@ margin: tight
 
 :: title ::
 
-## ミッション4：少しずつ高くなるメロディ
+# ミッション4：少しずつ高くなるメロディ
 
 :: left ::
 
@@ -733,7 +733,7 @@ color: white
 
 :: title ::
 
-## うまくいかないときは
+# うまくいかないときは
 
 :: content ::
 
@@ -760,7 +760,7 @@ color: white
 
 :: title ::
 
-## 作品を保存して、友だちと見せ合おう
+# 作品を保存して、友だちと見せ合おう
 
 :: content ::
 
@@ -781,7 +781,7 @@ color: white
 class: section-slide section-reflection
 ---
 
-## ふりかえり
+# ふりかえり
 
 三角形・四角形・六角形で、回す角度にはどんな決まりがあったかな？
 
