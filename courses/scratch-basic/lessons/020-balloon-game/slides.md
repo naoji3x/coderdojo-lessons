@@ -72,7 +72,7 @@ class: section-slide section-observe
 
 # ゲームのしかけを見つけよう
 
-<div class="text-xl mt-6">「何が変わった？」を言葉にできたら、作るヒントになる。</div>
+<div class="text-xl leading-loose mt-6">まずはパワーアップ版を見て、次に今日作るゲームで遊ぼう。<br/>「何が変わった？」を言葉にできたら、作るヒントになる。</div>
 
 <div class="teacher-cat" role="img" aria-label="案内役のねこ先生">
   <Cat :size="112" mood="happy" color="#8d99a6" />
