@@ -7,7 +7,6 @@
 
 - `npm install` 済みであること。Slidev（`@slidev/cli`）と既定テーマ（`@slidev/theme-default`）は開発依存として入っている。
 - コマンドはリポジトリのルートで `npx slidev` として実行する。
-- `package.json` の `slides:*` スクリプトは以前の Marp 用で、Slidev では使わない。Marp は今後撤去する予定である。
 
 ## 2. 置き場所
 
