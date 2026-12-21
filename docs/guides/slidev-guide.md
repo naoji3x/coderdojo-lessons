@@ -18,7 +18,7 @@ courses/<コース ID>/lessons/<3桁の連番>-<活動 ID>/
   slides.md        # 投影スライドの正本
   assets/          # この活動だけで使う素材
   public/          # 必要なときだけ。フロントマターやコンポーネントで使う画像
-  components/      # 必要なときだけ。Slidev のコンポーネント
+  components/      # 必要なときだけ。この活動だけで使う Slidev のコンポーネント
   dist/            # ビルドの出力。Git で管理しない
 ```
 
@@ -98,7 +98,7 @@ info: |
 
 ### 3.5. Scratch のブロック図
 
-Scratch のプログラムを説明するときは、活動ディレクトリの `components/ScratchBlocks.vue` を使う。図の元になる scratchblocks の記法は、コンポーネントの子要素として文字で書く。画像に変換して置くより、Git の差分でブロックの変更を確認しやすい。
+Scratch のプログラムを説明するときは、全デッキで共有する `ScratchBlocks` コンポーネントを使う（置き場は 3.7）。図の元になる scratchblocks の記法は、コンポーネントの子要素として文字で書く。画像に変換して置くより、Git の差分でブロックの変更を確認しやすい。
 
 ````markdown
 <ScratchBlocks label="得点を増やすブロック" :scale="0.8">
@@ -128,6 +128,21 @@ Scratch のプログラムを説明するときは、活動ディレクトリの
 - `slides.md` の中の `<style>` は、`<style src>` を含めて、そのページだけに効く（Slidev が scoped にする）。全体の見た目には使わない。
 - レイアウトごとの規則（例: 表紙の `.slidev-layout.cover p`）は、テーマのレイアウトにも同じ強さの規則があり、テーマが後から読み込まれて勝つことがある。効かない場合は `.slidev-layout.cover.cover p` のように class を重ねて強くする。
 - 見た目を変えたら、`slidev export --format png` で全ページを書き出し、変える前と比べる。
+
+### 3.7. 複数のデッキで共有するコンポーネント
+
+複数のデッキで使うコンポーネントは、活動ディレクトリへコピーせず、`slidev-addons/` のローカルの addon に置く。
+
+```text
+slidev-addons/scratch-blocks/
+  package.json                    # 名前は slidev-addon-scratch-blocks
+  components/ScratchBlocks.vue    # 直すのはこの1つだけ
+```
+
+- `package.json` の `slidev.addons` に書いた addon は、このリポジトリのすべてのデッキで読み込まれる。`slides.md` に設定を書かなくても `<ScratchBlocks>` を使える。
+- addon は `package.json` の `devDependencies` に `file:` で入れている。取り込んだ後や clone した後は、`npm install` を流す。
+- 1つの活動だけで使うコンポーネントは、これまでどおり活動ディレクトリの `components/` に置く。
+- コンポーネントが見つからなくても `slidev build` は成功するが、ブロック図は描かれない。addon や `package.json` の設定を変えたら、`slidev export --format png` でブロック図が出ることを確かめる。
 
 ## 4. 確認しながら書く
 
@@ -224,5 +239,6 @@ npx slidev export courses/scratch-basic/lessons/020-balloon-game/slides.md \
 | ----------------------------------- | ------ |
 | `slides.md`                         | する   |
 | `assets/`・`public/`・`components/` | する   |
+| `slidev-addons/`                    | する   |
 | `dist/`                             | しない |
 | `node_modules/.slidev/`             | しない |
