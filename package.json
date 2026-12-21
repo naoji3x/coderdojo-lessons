@@ -14,8 +14,14 @@
     "prettier": "^3.9.10",
     "prettier-plugin-slidev": "^1.0.5",
     "scratchblocks": "^3.7.1",
+    "slidev-addon-scratch-blocks": "file:slidev-addons/scratch-blocks",
     "slidev-theme-neversink": "^0.4.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
+  },
+  "slidev": {
+    "addons": [
+      "scratch-blocks"
+    ]
   }
 }
